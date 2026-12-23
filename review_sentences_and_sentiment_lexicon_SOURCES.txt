@@ -1,0 +1,69 @@
+Sources and licenses of review_sentences_sample.csv and sentiment_lexicon.csv
+==============================================================================
+
+Both files are screened samples of published data, made for teaching. This note states where each came from,
+its license and what was changed, as the two licenses ask.
+
+
+review_sentences_sample.csv    1,896 rows x 5 columns (id, source, label, text, page_split)
+------------------------------------------------------------------------------------------
+A screened sample of Sentiment Labelled Sentences: sentences from reviews of products (amazon.com, 613), movies
+(imdb.com, 594) and restaurants (yelp.com, 689), each marked positive (917) or negative (979).
+page_split marks the 70/30 split a course activity uses (1,327 training rows, 569 holdout rows).
+
+Source:  Kotzias, D. (2015). Sentiment Labelled Sentences [Dataset]. UCI Machine Learning Repository.
+         https://doi.org/10.24432/C57604   (https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences)
+         Created for: Kotzias, Denil, de Freitas and Smyth (2015), From Group to Individual Labels Using Deep
+         Features, KDD 2015.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Retrieved: 23 December 2026.
+
+Changes made to the source: whitespace runs became one space; dropped were sentences with a character outside
+plain ASCII, shorter than 20 or longer than 200 characters, with fewer than four words, with an offensive word,
+with a capitalized word after the first (names of people, films, brands and places), with a first word never
+written in lower case elsewhere in the collection (a name that opens the sentence), and near duplicates; the rows
+were put in a random order; the source names became products, movies and restaurants. 3,000 sentences in the
+source, 1,896 kept.
+
+
+sentiment_lexicon.csv    7,006 rows x 2 columns (word, score)
+--------------------------------------------------------------
+The word list of VADER, words only: 3,127 rated positive and 3,879 negative. The score is the mean of ten human
+ratings from -4 (extremely negative) to 4 (extremely positive), as published.
+
+Source:  Hutto, C.J. and Gilbert, E.E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of
+         Social Media Text. Eighth International Conference on Weblogs and Social Media (ICWSM-14).
+         vaderSentiment/vader_lexicon.txt of https://github.com/cjhutto/vaderSentiment
+License: MIT. The license text is below.
+Retrieved: 23 December 2026.
+
+Changes made to the source: only the token and its mean rating were kept (not the standard deviation or the ten
+raw ratings); apostrophes were deleted; dropped were entries that are not a single run of lower-case letters
+(emoticons, phrases, hyphenated words, entries with digits), entries with no vowel (text-message abbreviations)
+and offensive entries. 7,520 entries in the source, 7,006 kept (five more were second spellings of a word already
+kept). Only the list is here: VADER's rules (for negation, intensifiers, punctuation and capitals) are not.
+
+
+License of the VADER lexicon
+----------------------------
+The MIT License (MIT)
+
+Copyright (c) 2016 C.J. Hutto
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

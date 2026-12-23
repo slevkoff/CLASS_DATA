@@ -1,0 +1,1897 @@
+id,source,label,text,page_split
+1,restaurants,positive,"I got to enjoy the seafood salad, with a fabulous vinegrette.",train
+2,movies,positive,This is the number one best TH game in the series.,holdout
+3,products,positive,After trying many many handsfree gadgets this is the one that finally works well.,holdout
+4,restaurants,negative,"I have been to very few places to eat that under no circumstances would I ever return to, and this tops the list.",train
+5,movies,negative,"I know he was a contract player with little control over his scripts, but the acting was as bad as the script.",holdout
+6,products,positive,Battery is holding up well.,train
+7,restaurants,positive,The bathrooms are clean and the place itself is well decorated.,train
+8,movies,negative,"The plot simply rumbles on like a machine, desperately depending on the addition of new scenes.",train
+9,products,negative,[...] down the drain because of a weak snap!,train
+10,products,negative,This is essentially a communications tool that does not communicate.,holdout
+11,products,positive,"The microphone also works well, but (according to people I have called) it applifies everything.",train
+12,restaurants,negative,Went for lunch - service was slow.,train
+13,movies,negative,"And, quite honestly, often its not very good.",train
+14,restaurants,negative,I had to wait over 30 minutes to get my drink and longer to get 2 arepas.,holdout
+15,products,positive,It is easy to turn on and off when you are in the car and the volume controls are quite accessable.,train
+16,movies,negative,"The lines, the cuts, the audio, everything is wrong.",train
+17,movies,positive,Conclusion - I loved it.,train
+18,products,negative,Couldn't figure it out,train
+19,products,negative,"During several different 2 minute calls, I experienced 5 drops and it was in an area that had 5 bars.",train
+20,products,positive,"The ""1.2"" mega pixel camera, being a part of a phone, is reasonably good7.",holdout
+21,movies,negative,The script is a big flawed mess.,train
+22,products,negative,I'll be looking for a new earpiece.,holdout
+23,movies,positive,There's barely a boring moment in the film and there are plenty of humorous parts.,train
+24,movies,negative,"It is a film about nothing, just a pretext to show ridiculous action scenes.",train
+25,products,positive,"That being said, for a phone, the camera is very nice; many cool effects to play with, and video is decent as well.",train
+26,movies,negative,Whatever prompted such a documentary is beyond me!,holdout
+27,movies,negative,I'm translating movies for a living and this is the first movie in my 5-year working experience that I found offensive to my intelligence.,train
+28,movies,negative,I wasn't the least bit interested.,train
+29,restaurants,negative,It was probably dirt.,train
+30,movies,positive,"Saw the movie today and thought it was a good effort, good messages for kids.",holdout
+31,restaurants,positive,"That said, our mouths and bellies were still quite pleased.",train
+32,products,negative,"Even in my BMW 3 series which is fairly quiet, I have trouble hearing what the other person is saying.",holdout
+33,products,negative,I have had problems wit hit dropping signal and more.,holdout
+34,products,positive,This is hands down the best phone I've ever had.,train
+35,products,negative,All three broke within two months of use.,train
+36,movies,positive,There is a lot of beautiful places.,train
+37,movies,negative,Started watching this but didn't believe in any of the characters.,train
+38,products,negative,Do NOT buy if you want to use the holster.,train
+39,restaurants,negative,"As for the ""mains,"" also uninspired.",train
+40,restaurants,negative,She was quite disappointed although some blame needs to be placed at her door.,holdout
+41,products,negative,I did not bother contacting the company for few dollar product but I learned the lesson that I should not have bought this form online anyway.,train
+42,products,negative,I ordered this product first and was unhappy with it immediately.,train
+43,products,negative,Phone falls out easily.,train
+44,restaurants,negative,"The pizza tasted old, super chewy in not a good way.",train
+45,products,positive,I love all the features and form factor.,train
+46,restaurants,positive,Today is the second time I've been to their lunch buffet and it was pretty good.,train
+47,movies,positive,"The film is well paced, understated and one of the best courtroom documentaries I've seen.",train
+48,products,negative,Buttons are too small.,train
+49,restaurants,positive,They know how to make them here.,train
+50,movies,negative,"So mediocre in every aspect that it just becomes a dull, uninteresting mess, this is one of the most forgettable movies I've seen.",train
+51,movies,positive,The aerial scenes were well-done.,train
+52,restaurants,negative,Not tasty and the texture was just nasty.,train
+53,movies,negative,So bad...well...it's just bad.,train
+54,products,negative,"When it opens, the battery connection is broken and the device is turned off.",train
+55,products,negative,This results in the phone being either stuck at max volume or mute.,holdout
+56,movies,negative,"He really didn't seem to want to be hosting; his voice-overs were monotonous, didn't get involved with the guests.",holdout
+57,movies,negative,I am not a filmmaker nor am I a director but I would hide my head in the sand if I'd spent whatever amount of money and time on this movie.,train
+58,products,positive,The best phone in market :).,holdout
+59,movies,positive,The incredible soundtrack truly captures the essence of the film.,train
+60,products,positive,This phone works great.,holdout
+61,products,positive,"It's fits like a glove and is strong, secure, and durable.",holdout
+62,movies,negative,Now this is a movie I really dislike.,holdout
+63,movies,positive,You will leave the theater wanting to go out and dance under the stars.,train
+64,movies,positive,"You learn a lot about the real inside emotions of people in this movie, and a lot about the movie business itself.",holdout
+65,restaurants,positive,this was a different cut than the piece the other day but still wonderful and tender s well as well flavored.,holdout
+66,movies,positive,"I left the theater with a lilt in my step, joy in my heart and hope for the human race.",train
+67,products,negative,"First of all, it doesn't wear well.",train
+68,restaurants,positive,"Point your finger at any item on the menu, order it and you won't be disappointed.",train
+69,movies,negative,"I wouldn't say they're worth 2 hours of your time, though.",train
+70,movies,negative,"Oh yeah, and the storyline was pathetic too.",holdout
+71,movies,negative,If only someone involved with it knew how to string together narrative!,holdout
+72,movies,positive,This is truly an art movie--it actually has a lot of art in it.,train
+73,movies,negative,"Bad characters, bad story and bad acting.",train
+74,movies,positive,"However, after seeing the short again after about 25 years, I was amazed at how timeless the film actually is.",holdout
+75,restaurants,positive,"Overall, I like there food and the service.",holdout
+76,products,positive,I did not have any problem with this item and would order it again if needed.,train
+77,restaurants,positive,The staff was very attentive.,train
+78,products,negative,Buy a different phone - but not this.,train
+79,movies,positive,"They are so easy to love, but even more easy to identify with.",train
+80,restaurants,negative,We recently witnessed her poor quality of management towards other guests as well.,holdout
+81,products,positive,Battery life is real good.,holdout
+82,restaurants,positive,Wonderful lil tapas and the ambience made me feel all warm and fuzzy inside.,train
+83,products,positive,"I use this product in a motor control center where there is a lot of high voltage humming from the equipment, and it works great!",train
+84,movies,positive,") some great music, and terrific scenery.",train
+85,restaurants,negative,I also decided not to send it back because our waitress looked like she was on the verge of having a heart attack.,train
+86,products,positive,It is simple to use and I like it.,train
+87,products,negative,"Finally, after three or four times the spring of the latch broke and I could not use it any longer on the visor.",train
+88,restaurants,positive,"Not a weekly haunt, but definitely a place to come back to every once in a while.",holdout
+89,restaurants,positive,We had a group of 70+ when we claimed we would only have 40 and they handled us beautifully.,train
+90,restaurants,positive,Their rotating beers on tap is also a highlight of this place.,train
+91,restaurants,negative,Seafood was limited to boiled shrimp and crab legs but the crab legs definitely did not taste fresh.,train
+92,movies,negative,"Whatever the producer was going for, he missed entirely.",train
+93,restaurants,positive,"This was my first crawfish experience, and it was delicious!",train
+94,movies,positive,"When I first watched this movie, in the 80s, I loved it.",train
+95,products,negative,Battery lasts only a few hours.,train
+96,movies,negative,"It had some average acting from the main person, and it was a low budget as you clearly can see.",train
+97,restaurants,positive,"Of all the dishes, the salmon was the best, but all were great.",holdout
+98,movies,negative,"Another thing I didn't really like is when a character got punched in the face, a gallon of blood would spew forth soon after.",train
+99,restaurants,negative,"I know this is not like the other restaurants at all, something is very off here!",train
+100,products,negative,"however, my girl was complain that some time the phone doesn't wake up like normal phone does.",train
+101,products,positive,"Great product, fast shipping!.",train
+102,products,positive,It has everything I need and I couldn't ask for more.,holdout
+103,restaurants,positive,"The staff is always super friendly and helpful, which is especially cool when you bring two small boys and a baby!",train
+104,movies,positive,"I especially liked the non-cliche choices with the parents; in other movies, I could predict the dialog verbatim, but the writing in this movie made better selections.",train
+105,movies,positive,"Highly recommended for all ages, although the younger set will probably not appreciate some of the more subtle references, they will certainly appreciate one galley scene in particular!",holdout
+106,movies,negative,"For those that haven't seen it, don't waste your time!",holdout
+107,movies,positive,"Special mention should be made of the superb music score and sound effects, which are an integral element in helping to make this such a memorable and enjoyable cartoon.",train
+108,movies,positive,You truly take this journey through the eyes and soul of a child.,train
+109,movies,positive,"It's quite simply the highest, most superlative form of cinema imaginable.",holdout
+110,restaurants,positive,The atmosphere was great with a lovely duo of violinists playing songs we requested.,holdout
+111,movies,negative,"With the originality and freshness of the first movie now spent, this remake had little else to offer.",holdout
+112,products,negative,Too bad you have to pay up to $$$ a month for the service!,holdout
+113,restaurants,negative,"The sangria was about half of a glass wine full and was $12, ridiculous.",train
+114,products,positive,I am also very happy with the price.,train
+115,movies,positive,"I won't say any more - I don't like spoilers, so I don't want to be one, but I believe this film is worth your time.",train
+116,restaurants,negative,The kids play area is NASTY!,train
+117,movies,negative,I couldn't take them seriously.,train
+118,restaurants,positive,The menu had so much good stuff on it i could not decide!,holdout
+119,products,positive,I have been very happy with the 510 and have had NO complaints from any one regarding my sound quality on their end.,train
+120,movies,negative,It will drive you barking mad!,train
+121,movies,negative,"putting the race card aside, lets look at the major flaw in the film: they destroy latifa's character.",holdout
+122,products,negative,The screen does get smudged easily because it touches your ear and face.,train
+123,restaurants,positive,It was absolutely amazing.,train
+124,products,negative,We received a WHITE colored battery that goes DEAD after a couple hoursTHe original used to last a week - but still lasts longer than thereplacement,holdout
+125,restaurants,negative,We will not be coming back.,train
+126,restaurants,positive,The seasonal fruit was fresh white peach puree.,train
+127,restaurants,negative,The ambiance isn't much better.,train
+128,restaurants,positive,"Be sure to order dessert, even if you need to pack it to-go - the tiramisu and cannoli are both to die for.",train
+129,products,negative,I am sorry I made this purchase.,train
+130,movies,negative,I never walked out of a movie faster.,holdout
+131,restaurants,negative,"Poor service, the waiter made me feel like I was stupid every time he came to the table.",holdout
+132,movies,negative,It failed to convey the broad sweep of landscapes that were a great part of the original.,train
+133,restaurants,negative,It's NOT hard to make a decent hamburger.,train
+134,products,positive,im surprised this is a good quality car charger and there's not much reviews about it.,train
+135,restaurants,negative,I was disgusted because I was pretty sure that was human hair.,holdout
+136,restaurants,positive,All of the tapas dishes were delicious!,train
+137,products,positive,We have gotten a lot of compliments on it.,train
+138,products,negative,It was a waste of my money.,train
+139,movies,positive,"Being a 90's child, I truly enjoyed this show and I can proudly say that I enjoyed it big time and even more than the classical WB cartoons.",holdout
+140,movies,positive,I will never forget it now.,train
+141,products,negative,"The loudspeaker option is great, the bumpers with the lights is very ... appealing.",holdout
+142,restaurants,negative,"Then, as if I hadn't wasted enough of my life there, they poured salt in the wound by drawing out the time it took to bring the check.",holdout
+143,products,positive,He was very impressed when going from the original battery to the extended battery.,holdout
+144,products,positive,Headset works great & was packaged nicely to avoid any damage.,holdout
+145,restaurants,negative,It kept getting worse and worse so now I'm officially done.,train
+146,movies,negative,The movie seemed a little slow at first.,train
+147,products,negative,"No additional ear gels provided, and no instructions whatsoever.",holdout
+148,products,negative,Were JERKS on the phone.,holdout
+149,products,positive,So far it has worked like a charm.,train
+150,restaurants,positive,It is PERFECT for a sit-down family meal or get together with a few friends.,train
+151,restaurants,negative,Won't ever go here again.,holdout
+152,restaurants,positive,Pretty good beer selection too.,holdout
+153,movies,positive,"steve martin delivers a really funny performance of a middle-aged, upper class, uptight white guy.",train
+154,movies,positive,I can think of no other film where something vitally important occurs every other minute.,train
+155,products,negative,Not good when wearing a hat or sunglasses.,train
+156,products,negative,"However, after about a year, the fliptop started to get loose and wobbly and eventually my screen went black and I couldn't receive and place calls.",train
+157,movies,negative,This is probably one of the least effective and utterly unoriginal films I have ever seen in my entire life.,train
+158,restaurants,negative,"I go to far too many places and I've never seen any restaurant that serves a 1 egg breakfast, especially for $4.00.",train
+159,products,positive,Also its slim enough to fit into my alarm clock docking station without removing the case.,train
+160,restaurants,positive,I will continue to come here on ladies night andddd date night ... highly recommend this place to anyone who is in the area (;,train
+161,movies,negative,"The hockey scenes are terrible, defensemen playing like they're 5 years old, goalies diving at shots that are 10 feet wide of the net, etc.",train
+162,movies,positive,"Much more interesting, more action, more suspense, and less of the unneeded controversy.",holdout
+163,restaurants,negative,"Probably never coming back, and wouldn't recommend it.",train
+164,restaurants,negative,"The chains, which I'm no fan of, beat this place easily.",train
+165,restaurants,negative,The service here leaves a lot to be desired.,train
+166,restaurants,positive,It is worth the drive.,holdout
+167,restaurants,negative,"Unfortunately, we must have hit the bakery on leftover day because everything we ordered was STALE.",train
+168,restaurants,negative,We watched our waiter pay a lot more attention to other tables and ignore us.,train
+169,products,negative,"It was an inexpensive piece, but I would still have expected better quality.",train
+170,movies,negative,You'd have to have the IQ of particularly stupid mollusk not to see that one coming.,train
+171,movies,positive,You won't forget this movie!,train
+172,restaurants,negative,There is not a deal good enough that would drag me into that establishment again.,train
+173,restaurants,negative,They brought a fresh batch of fries and I was thinking yay something warm but no!,train
+174,movies,positive,"The acting helps the writing along very well (maybe the idiot-savant sister could have been played better), and it is a real joy to watch.",train
+175,movies,negative,If you haven't choked in your own vomit by the end (by all the cheap drama and worthless dialogue) you've must have bored yourself to death with this waste of time.,train
+176,restaurants,negative,"Perhaps I caught them on an off night judging by the other reviews, but I'm not inspired to go back.",train
+177,movies,positive,This movie is a good and humorous comment on life in 2006.,train
+178,movies,negative,When I saw it in the theater I thought I was going to be sick.,holdout
+179,restaurants,positive,"I had heard good things about this place, but it exceeding every hope I could have dreamed of.",train
+180,products,positive,The keyboard is a nice compromise between a full QWERTY and the basic cell phone number keypad.,train
+181,restaurants,negative,"It was so bad, I had lost the heart to finish it.",train
+182,products,negative,I have to jiggle the plug to get it to line up right to get decent volume.,train
+183,products,negative,Do not make the same mistake as me.,train
+184,products,negative,WARNING - DO NOT BUY!!.,holdout
+185,movies,negative,Also the story and acting were weak.,train
+186,movies,positive,Highly entertaining at all angles.,train
+187,restaurants,positive,My ribeye steak was cooked perfectly and had great mesquite flavor.,train
+188,products,positive,Authentic leather with nice shine and comfort .I recommend you this case !!,holdout
+189,movies,negative,The plot was the same as pretty much every other cheap horror.,train
+190,products,positive,"I have only had it for a few weeks, but so far, so good.",train
+191,restaurants,negative,I've never been more insulted or felt disrespected.,train
+192,restaurants,positive,You can't beat that.,train
+193,products,negative,"The internet access was fine, it the rare instance that it worked.",holdout
+194,restaurants,negative,"It was either too cold, not enough flavor or just bad.",holdout
+195,restaurants,positive,Awesome selection of beer.,holdout
+196,products,negative,wont work right or atleast for me.,train
+197,movies,negative,I came out of it feeling angry.,train
+198,restaurants,positive,Seriously killer hot chai latte.,train
+199,products,positive,"I've dropped my phone more times than I can say, even on concrete and my phone is still great (knock on wood!).",train
+200,restaurants,negative,I dont think I will be back for a very long time.,train
+201,movies,positive,It really created a unique feeling though.,train
+202,restaurants,positive,This place is amazing!,train
+203,restaurants,negative,"The chipolte ranch dipping sause was tasteless, seemed thin and watered down with no heat.",holdout
+204,movies,negative,You can't even tell if they have any talent because they not only have pathetic lines to speak but the director gave them no action.,train
+205,products,positive,best bluetooth on the market.,train
+206,products,negative,I wouldn't recommend buying this product.,train
+207,movies,negative,"Of course, the acting is blah.",train
+208,restaurants,negative,The worst was the salmon sashimi.,holdout
+209,restaurants,negative,I swung in to give them a try but was deeply disappointed.,train
+210,restaurants,positive,I'll definitely be in soon again.,train
+211,restaurants,negative,The RI style calamari was a joke.,train
+212,restaurants,negative,What happened next was pretty....off putting.,train
+213,restaurants,negative,"I mean really, how do you get so famous for your fish and chips when it's so terrible!?!",train
+214,restaurants,negative,The WORST EXPERIENCE EVER.,train
+215,restaurants,positive,I was seated immediately.,holdout
+216,products,positive,One of my favorite purchases ever.,train
+217,products,positive,"The color is even prettier than I thought it would be, and the graphics are incredibly sharp.",train
+218,movies,negative,"Characters are one-dimensional, even the good guys and especially the bad guys.",train
+219,products,negative,A PIECE OF JUNK THAT BROKE AFTER BEING ON MY PHONE FOR 2 DAYS!!!,holdout
+220,restaurants,positive,The pizza selections are good.,train
+221,restaurants,negative,"After 20 minutes wait, I got a table.",holdout
+222,restaurants,negative,"This place is not quality sushi, it is not a quality restaurant.",holdout
+223,movies,negative,The movie is terribly boring in places.,train
+224,restaurants,negative,Once your food arrives it's meh.,train
+225,restaurants,positive,This place was such a nice surprise!,holdout
+226,restaurants,positive,- the food is rich so order accordingly.,train
+227,movies,negative,All this movie does is make you sick watching all these slackers make excuses for their stupid actions for 90 minutes.,train
+228,restaurants,negative,I've lived here since 1979 and this was the first (and last) time I've stepped foot into this place.,train
+229,restaurants,positive,I'd love to go back.,train
+230,products,negative,i got this phone around the end of may and i'm completely unhappy with it.,holdout
+231,restaurants,positive,I would definitely recommend the wings as well as the pizza.,train
+232,movies,negative,"But I recommend waiting for their future efforts, let this one go.",train
+233,movies,positive,"If there was ever an indication of a writer and a director's ability to meld two highly volatile temperaments into a seamless union of creativity, then this is it!",train
+234,products,positive,I am more than happy with this product.,holdout
+235,restaurants,positive,"After one bite, I was hooked.",train
+236,products,negative,The earpiece on this is too large or too heavy...it keeps falling out of my ear.,holdout
+237,restaurants,negative,Best of luck to the rude and non-customer service focused new management.,holdout
+238,restaurants,negative,This place is way too overpriced for mediocre food.,holdout
+239,restaurants,positive,"Not to mention the combination of pears, almonds and bacon is a big winner!",holdout
+240,restaurants,negative,"Also, the fries are without a doubt the worst fries I've ever had.",train
+241,products,negative,After a year the battery went completely dead on my headset.,train
+242,movies,positive,I must say I have taped most of the episodes and i find myself watching them over and over again.,holdout
+243,restaurants,negative,"Unfortunately, it was not good.",holdout
+244,products,negative,"The cable looks so thin and flimsy, it is scary.",train
+245,products,positive,"It works great with a car charger, especially if you cannot plug in two adapters at the same time.",holdout
+246,restaurants,negative,I had the mac salad and it was pretty bland so I will not be getting that again.,train
+247,restaurants,positive,"Oh this is such a thing of beauty, this restaurant.",holdout
+248,movies,negative,Is it possible for a movie to get any worse than this?,holdout
+249,restaurants,positive,Owner's are really great people.!,train
+250,movies,positive,This is actually a very smart movie.,train
+251,products,negative,The battery runs down quickly.,train
+252,products,positive,The design is very good.4.,holdout
+253,products,positive,I love the ringtones because they are so upbeat!,train
+254,products,negative,The instruction manual is lacking.,train
+255,products,negative,Then I had to continue pairing it periodically since it somehow kept dropping.,train
+256,products,positive,"Excellent sound, battery life and inconspicuous to boot!.",train
+257,products,negative,The volume switch rocketed out of the unit to a destination unknown.,train
+258,products,negative,I bought two of them and neither will charge.,train
+259,movies,positive,All in all I give this one a resounding 9 out of 10.,train
+260,restaurants,negative,"Despite how hard I rate businesses, its actually rare for me to give a 1 star.",train
+261,products,negative,"horrible, had to switch 3 times.",holdout
+262,restaurants,positive,The black eyed peas and sweet potatoes... UNREAL!,train
+263,products,positive,"It quit working after I'd used it for about 18 months, so I just purchased another one because this is the best headset I've ever owned.",train
+264,movies,positive,"his performance, as awarded, was stunning.",holdout
+265,products,positive,Everything about it is fine and reasonable for the price i.e.,train
+266,movies,negative,"By the time the film ended, I not only disliked it, I despised it.",holdout
+267,restaurants,positive,We definately enjoyed ourselves.,train
+268,restaurants,negative,"I could barely stomach the meal, but didn't complain because it was a business lunch.",train
+269,movies,positive,"Their on-screen chemistry, critical to the entire film, is genuine.",train
+270,products,negative,It didn't charge for me.,train
+271,movies,positive,"The only thing really worth watching was the scenery and the house, because it is beautiful.",train
+272,restaurants,negative,"a drive thru means you do not want to wait around for half an hour for your food, but somehow when we end up going here they make us wait and wait.",train
+273,movies,negative,This would not even be good as a made for TV flick.,train
+274,products,negative,I've had this bluetoooth headset for some time now and still not comfortable with the way it fits on the ear.,holdout
+275,products,positive,The sound quality is excellent as well.,train
+276,movies,negative,"I was very uneasy with how bad this movie was, but not scared at all.",train
+277,restaurants,negative,I dressed up to be treated so rudely!,holdout
+278,restaurants,positive,"I gave it 5 stars then, and I'm giving it 5 stars now.",train
+279,products,negative,"It didn't work, people can not hear me when I talk.",train
+280,restaurants,positive,All the bread is made in-house!,train
+281,restaurants,negative,It really is impressive that the place hasn't closed down.,train
+282,movies,positive,It is a true classic.,train
+283,products,positive,"good item, low price.",train
+284,movies,positive,"The point is the journey, a journey that touches every member of the family.",train
+285,products,positive,Very satisifed with that.,train
+286,products,positive,"Because both ears are occupied, background is not distracting at all.",train
+287,products,positive,The case is great and works fine with the 680.,train
+288,restaurants,positive,The chicken was deliciously seasoned and had the perfect fry on the outside and moist chicken on the inside.,train
+289,restaurants,positive,"In an interesting part of town, this place is amazing.",train
+290,restaurants,negative,"I'd rather eat airline food, seriously.",holdout
+291,restaurants,negative,I think food should have flavor and texture and both were lacking.,train
+292,restaurants,positive,The only redeeming quality of the restaurant was that it was very inexpensive.,train
+293,restaurants,positive,Service was good and the company was better!,train
+294,products,negative,This allows the possibility of double booking for the same date and time after the first.,train
+295,movies,positive,"Yet, I enjoy watching it.",holdout
+296,products,negative,They made this case too small and is very difficult to install.,holdout
+297,products,positive,"but it is great, i would really recommend it",train
+298,restaurants,positive,My drink was never empty and he made some really great menu suggestions.,holdout
+299,products,negative,I does not maintain a connection with the computer while it is on my lap.,train
+300,products,positive,Really pleased with this product so far.,train
+301,products,negative,There's a horrible tick sound in the background on all my calls that I have never experienced before.,holdout
+302,movies,positive,It was also the right balance of war and love.,holdout
+303,products,negative,The picture resolution is far below what other comparably-priced phones are offering today.,train
+304,products,negative,its extremely slow and takes forever to do anything with it.,train
+305,restaurants,positive,"Great steak, great sides, great wine, amazing desserts.",train
+306,products,negative,I'm a bit disappointed.,train
+307,products,negative,"If you hate earbugs, avoid this phone by all means.",train
+308,restaurants,positive,"I really do recommend this place, you can go wrong with this donut place!",train
+309,restaurants,negative,Worst food/service I've had in a while.,train
+310,movies,negative,"Again, no plot at all.",train
+311,restaurants,negative,We won't be returning.,train
+312,restaurants,negative,"The chicken I got was definitely reheated and was only ok, the wedges were cold and soggy.",train
+313,products,negative,Not good enough for the price.,holdout
+314,restaurants,positive,They have a really nice atmosphere.,train
+315,movies,positive,This is a stunning movie.,train
+316,products,positive,This is a great deal.,train
+317,products,negative,This product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it,holdout
+318,restaurants,positive,That's right....the red velvet cake.....ohhh this stuff is so good.,holdout
+319,restaurants,positive,"Their menu is diverse, and reasonably priced.",train
+320,movies,positive,This is definitely a cult classic well worth viewing and sharing with others.,train
+321,products,negative,It is practically useless and did not add any kind of boost to my reception after I bought it.,train
+322,products,negative,camera color balance is AWFUL.,train
+323,restaurants,negative,"Although I very much liked the look and sound of this place, the actual experience was a bit disappointing.",holdout
+324,movies,negative,1/10 - and only because there is no setting for 0/10.,holdout
+325,movies,negative,I'm still trying to get over how bad it was.,holdout
+326,restaurants,negative,This greedy corporation will NEVER see another dime from me!,holdout
+327,products,negative,"I didn't want the clip going over the top of my ear, causing discomfort.",train
+328,restaurants,negative,Must have been an off night at this place.,holdout
+329,products,positive,"* Comes with a strong light that you can use to light up your camera shots, and even flash SOS signals (seriously!",train
+330,restaurants,negative,"And the drinks are WEAK, people!",holdout
+331,products,positive,"It fits comfortably in either ear, the sound is clear and loud, and the charge lasts a couple of days.",train
+332,products,positive,The sound is clear and the people I talk to on it are amazed at the quality too.,train
+333,movies,negative,The result is a film that just don't look right.,holdout
+334,products,positive,"I've only had my bluetooth for a few weeks, but I really like it.",train
+335,restaurants,negative,Tried to go here for lunch and it was a madhouse.,train
+336,products,negative,This is so embarassing and also my ears hurt if I try to push the ear plug into my ear.,train
+337,movies,negative,The directing and the cinematography aren't quite as good.,train
+338,products,negative,"It is cheap, and it feel and look just as cheap.",holdout
+339,movies,positive,This is such a fun and funny movie.,train
+340,products,positive,For the price this was a great deal.,train
+341,movies,positive,But in terms of the writing it's very fresh and bold.,holdout
+342,restaurants,positive,The only thing I did like was the prime rib and dessert section.,train
+343,products,positive,Exactly what I wanted.,holdout
+344,restaurants,negative,"For a self proclaimed coffee cafe, I was wildly disappointed.",train
+345,restaurants,positive,Everything was perfect the night we were in.,holdout
+346,movies,positive,"The acting, as you'd expect from this cast, is top notch.",holdout
+347,restaurants,positive,The croutons also taste homemade which is an extra plus.,train
+348,restaurants,positive,Just as good as when I had it more than a year ago!,train
+349,products,negative,The pleather case doesn't fit.,train
+350,movies,negative,"These are the central themes of the film and they are handled ineptly, stereotypically and with no depth of imagination.",holdout
+351,restaurants,positive,"The chips and salsa were really good, the salsa was very fresh.",train
+352,restaurants,positive,"Good value, great food, great service.",train
+353,products,positive,I love this cable - it allows me to connect any mini-USB device to my PC.,holdout
+354,restaurants,negative,Weird vibe from owners.,train
+355,restaurants,negative,The server was very negligent of our needs and made us feel very unwelcome... I would not suggest this place!,train
+356,movies,negative,"I guess it was supposed to be clever twist, then shed some light on the situation, but it was just stupid.",holdout
+357,restaurants,negative,"We had so much to say about the place before we walked in that he expected it to be amazing, but was quickly disappointed.",train
+358,movies,negative,there is no real plot.,holdout
+359,restaurants,positive,These are the nicest restaurant owners I've ever come across.,train
+360,movies,positive,This movie is possibly one of the most creative works of horror ever.,train
+361,movies,negative,The basic premise is wasted since it is sidelined by the inexplicable focus on the documentary crew.,train
+362,movies,positive,"I couldn't think of a better way to end the film, but a smile on my face, great way to wrap up an amazing film and trilogy!",train
+363,movies,positive,"Still, I do like this movie for it's empowerment of women; there's not enough movies out there like this one.",train
+364,restaurants,negative,Definitely not worth the $3 I paid.,train
+365,products,negative,I can't use this case because the smell is disgusting.,train
+366,movies,positive,His performance is simply genius.,train
+367,movies,positive,It is an insane game.,holdout
+368,movies,negative,THERE IS NO PLOT OR STORYLINE!!,train
+369,products,positive,"I like the fact that it rests lightly against your ear, rather than inside.",train
+370,products,negative,If you plan to use this in a car forget about it.,train
+371,restaurants,negative,"How can you call yourself a steakhouse if you can't properly cook a steak, I don't understand!",holdout
+372,products,negative,Excellent starter wireless headset.,train
+373,products,positive,My headset works just peachy-keen.,train
+374,restaurants,negative,The service was meh.,holdout
+375,restaurants,positive,An absolute must visit!,train
+376,restaurants,negative,The food wasn't good.,train
+377,movies,positive,The scripting of the subtle comedy is unmatched by any movie in recent years.,holdout
+378,restaurants,negative,I took back my money and got outta there.,holdout
+379,movies,positive,A good commentary of today's love and undoubtedly a film worth seeing.,train
+380,products,positive,"But, in any case, the best part is, you can download these pictures to your laptop using IR, or even send pictures from your laptop to the phone.",train
+381,restaurants,negative,"I don't know what the big deal is about this place, but I won't be back ""ya'all"".",train
+382,products,positive,This one works and was priced right.,holdout
+383,movies,negative,In particular the relationship between the bakery assistant and the waitress just didn't work for me at all.,train
+384,products,positive,I have always used corded headsets and the freedom from the wireless is very helpful.,holdout
+385,products,negative,However I needed some better instructions.,train
+386,restaurants,negative,We won't be going back anytime soon!,train
+387,movies,positive,"Excellent cast, story line, performances.",train
+388,restaurants,negative,"The building itself seems pretty neat; the bathroom is pretty trippy, but I wouldn't eat here again.",train
+389,movies,positive,The attractive set used throughout most of the film is an eye-pleasing gem.,train
+390,restaurants,positive,"Service is quick and even ""to go"" orders are just like we like it!",holdout
+391,restaurants,negative,We literally sat there for 20 minutes with no one asking to take our order.,holdout
+392,restaurants,negative,"This is was due to the fact that it took 20 minutes to be acknowledged, then another 35 minutes to get our food...and they kept forgetting things.",train
+393,restaurants,positive,"On the good side, the staff was genuinely pleasant and enthusiastic - a real treat.",train
+394,products,positive,I usually don't like headbands but this one is very lightweight & doesn't mess up my hair.,train
+395,products,positive,"Small, sleek, impressive looking, practical setup with ample storage in place.",train
+396,movies,negative,"But the convoluted plot just didn't convince me, and much of the film was watched with a weird, questioning glance.",train
+397,products,negative,Don't buy this product.,train
+398,products,positive,Will order from them again!,train
+399,restaurants,negative,"The menu is always changing, food quality is going down & service is extremely slow.",holdout
+400,products,negative,"The design is very odd, as the ear ""clip"" is not very comfortable at all.",train
+401,restaurants,negative,By this time our side of the restaurant was almost empty so there was no excuse.,train
+402,restaurants,negative,"However, my recent experience at this particular location was not so good.",train
+403,products,negative,The buttons for on and off are bad.,train
+404,products,negative,As I said above....PRETTY USELESS!,holdout
+405,restaurants,negative,I was shocked because no signs indicate cash only.,train
+406,movies,negative,There is no plot here to keep you going in the first place.,train
+407,restaurants,negative,I have never had such bland food which surprised me considering the article we read focused so much on their spices and flavor.,holdout
+408,products,negative,"VERY cheap plastic, creaks like an old wooden floor.",train
+409,restaurants,negative,WILL NEVER EVER GO BACK AND HAVE TOLD MANY PEOPLE WHAT HAD HAPPENED.,train
+410,movies,positive,"The characters are interesting and you want to find out more about them the longer the movie goes on, and I think people will be surprised by who does and doesn't make it.",holdout
+411,products,negative,Pretty piece of junk.,train
+412,movies,negative,Lame would be the best way to describe it.,holdout
+413,products,negative,"None of it works, just don't buy it.",holdout
+414,restaurants,negative,"I live in the neighborhood so I am disappointed I won't be back here, because it is a convenient location.",train
+415,restaurants,positive,The roast beef sandwich tasted really good!,train
+416,restaurants,positive,The restaurant is very clean and has a family restaurant feel to it.,train
+417,products,negative,I was not impressed by this product.,train
+418,products,negative,AFter the first charge kept going dead after 12 minutes.,train
+419,restaurants,positive,The steak was amazing...rge fillet relleno was the best seafood plate i have ever had!,holdout
+420,movies,positive,Give this one a look.,train
+421,restaurants,positive,I really enjoyed eating here.,train
+422,restaurants,negative,We aren't ones to make a scene at restaurants but I just don't get it...definitely lost the love after this one!,train
+423,movies,negative,The characters were very 'stagey' and the storyline was a lot like a stage farce.,train
+424,products,negative,"This product is clearly not ready for prime time, I don't care how cool it looks, if you can't tell a call is coming in it's worthless.",train
+425,movies,negative,"It was forced, like everything in this movie.",holdout
+426,movies,positive,BLACK WATER is a thriller that manages to completely transcend it's limitations (it's an indie flick) by continually subverting expectations to emerge as an intense experience.,train
+427,restaurants,positive,Their monster chicken fried steak and eggs is my all time favorite.,train
+428,products,positive,I love this bluetooth!,train
+429,products,negative,You have to hold the phone at a particular angle for the other party to hear you clearly.,train
+430,products,positive,It was a great phone.,holdout
+431,movies,positive,See both films if you can.,train
+432,products,negative,I cannot make calls at certain places.,holdout
+433,restaurants,positive,"Level 5 spicy was perfect, where spice didn't over-whelm the soup.",holdout
+434,products,negative,I wish I could return the unit and get back my money.,train
+435,restaurants,negative,We waited for thirty minutes to be seated (although there were 8 vacant tables and we were the only folks waiting).,train
+436,movies,negative,This may be the only bad film he ever made.,train
+437,movies,positive,Also great directing and photography.,train
+438,products,negative,Makes it easier to keep up with my bluetooth when I'm not wearing it.,train
+439,products,positive,I especially love the long battery life.,train
+440,products,negative,"Not only will it drain your player, but may also potentially fry it.",train
+441,restaurants,positive,The food was outstanding and the prices were very reasonable.,holdout
+442,movies,positive,"For people who are first timers in film making, I think they did an excellent job!!",train
+443,restaurants,negative,I don't recommend unless your car breaks down in front of it and you are starving.,holdout
+444,products,negative,The phone takes FOREVER to charge like 2 to 5 hours literally.,train
+445,movies,negative,"I let my girlfriend talk me into seeing this - bad idea, we both hated it.",train
+446,products,negative,I got the car charger and not even after a week the charger was broken...I went to plug it in and it started smoking.,train
+447,products,negative,It makes very strange ticking noises before it ends the call.,train
+448,products,negative,"bad fit, way too big.",holdout
+449,restaurants,negative,"I started this review with two stars, but I'm editing it to give it only one.",holdout
+450,restaurants,negative,Don't bother coming here.,train
+451,restaurants,negative,And the red curry had so much bamboo shoots and wasn't very tasty to me.,train
+452,movies,positive,Very nice and relaxing late night viewing.,train
+453,products,negative,"As many people complained, I found this headset's microphone was very weak.",holdout
+454,restaurants,negative,The only reason to eat here would be to fill up before a night of binge drinking just to get some carbs in your stomach.,train
+455,restaurants,negative,I probably would not go here again.,train
+456,products,negative,"This item worked great, but it broke after 6 months of use.",holdout
+457,movies,negative,"Only like 3 or 4 buildings used, a couple of locations MAYBE, & poor hummh!",holdout
+458,movies,positive,But this movie really got to me.,holdout
+459,products,negative,It is unusable in a moving car at freeway speed.,train
+460,products,negative,Earbud piece breaks easily.,train
+461,products,negative,I used to talk on it for 1 - 1 1/2 hours and the battery would be literally drained and dying.,train
+462,products,negative,They work about 2 weeks then break.,holdout
+463,movies,negative,And if that isn't enough of a mess of a movie for you - the picture is also marred with a constant use of studio sets and indoor exteriors.,holdout
+464,restaurants,positive,"The sides are delish - mixed mushrooms, yukon gold puree, white corn - beateous.",train
+465,products,positive,I've owned this phone for 7 months now and can say that it's the best mobile phone I've had.,holdout
+466,products,positive,I have read other's reviews here but I haven't had any problem with it.,train
+467,movies,negative,That was done in the second movie.,holdout
+468,restaurants,positive,The inside is really quite nice and very clean.,train
+469,products,positive,good protection and does not make phone too bulky.,holdout
+470,restaurants,positive,"Back to good BBQ, lighter fare, reasonable pricing and tell the public they are back to the old ways.",train
+471,restaurants,negative,"The burger had absolutely no flavor - the meat itself was totally bland, the burger was overcooked and there was no charcoal flavor.",holdout
+472,products,positive,The phone loads super!,train
+473,movies,negative,"In short, don't bother with this movie.",holdout
+474,products,negative,The phone crashed completely and now I have to get it replaced.,holdout
+475,products,positive,This little device has transformed my organizational capability and made my life a whole lot easier.,train
+476,movies,negative,(very serious spoilers) this movie was a huge disappointment.,train
+477,restaurants,negative,But I don't like it.,train
+478,products,positive,"This case has passed the one year mark and while it shows signs of wear, it is 100% functional.",train
+479,restaurants,positive,Great place fo take out or eat in.,train
+480,products,positive,"The seller is very understanding and patient, I would definitely buy from them again.",train
+481,restaurants,positive,Service was exceptional and food was a good as all the reviews.,train
+482,products,negative,I tried talking real loud but shouting on the telephone gets old and I was still told it wasn't great.,holdout
+483,products,positive,I was very excited to get this headset because I thought it was really cute.,train
+484,products,negative,Reception is terrible and full of static.,train
+485,products,positive,This product is ideal for people like me whose ears are very sensitive.,train
+486,restaurants,negative,"After waiting an hour and being seated, I was not in the greatest of moods.",holdout
+487,restaurants,positive,Each day of the week they have a different deal and it's all so delicious!,train
+488,restaurants,negative,I'm not impressed with the concept or the food.,train
+489,movies,positive,Definitely worth seeing it's the sort of thought provoking film that forces you to question your own threshold of loneliness.,train
+490,movies,negative,"On the negative, it's insipid enough to cause regret for another 2 hours of life wasted in front of the screen.",train
+491,movies,positive,"It is wonderful and inspiring to watch, and I hope that it gets released again on to video or DVD.",train
+492,products,negative,I would not recommend this item to anyone.,holdout
+493,restaurants,negative,the presentation of the food was awful.,train
+494,movies,positive,The movie I received was a great quality film for it's age.,holdout
+495,restaurants,negative,This place has a lot of promise but fails to deliver.,train
+496,movies,positive,Everything about this film is simply incredible.,train
+497,movies,negative,"This is a chilly, unremarkable movie about an author living/working in a chilly abstruse culture.",train
+498,movies,positive,I was deeply impressed with the character he played.,holdout
+499,movies,positive,add betty white and jean smart and you have a great cast - everyone played their parts really well.,train
+500,restaurants,positive,"All in all an excellent restaurant highlighted by great service, a unique menu, and a beautiful setting.",train
+501,movies,negative,"But she is still a bad actress, repeating her robotic face moves in each of her pictures.",train
+502,products,positive,Now I know that I made a wise decision.,train
+503,restaurants,positive,So flavorful and has just the perfect amount of heat.,holdout
+504,restaurants,positive,Kids pizza is always a hit too with lots of great side dish options for the kiddos!,holdout
+505,restaurants,positive,Bacon is hella salty.,train
+506,products,positive,The cutouts and buttons are placed perfectly.,holdout
+507,restaurants,positive,First time going but I think I will quickly become a regular.,holdout
+508,restaurants,negative,"Same evening, him and I are both drastically sick.",train
+509,products,negative,I'd like to return it.,holdout
+510,products,negative,"I was sitting in my vehicle, with the cradle on my belt, and the headset lost signal.",train
+511,products,negative,"This was utterly confusing at first, which caused me to lose a couple of very, very important contacts.",train
+512,movies,positive,"The characters are interesting, even if a bit predictable.",train
+513,movies,negative,"Even when the women finally show up, there is no sign of improvement; the most expected things happen and by the time the film is over, you might be far asleep.",train
+514,movies,negative,The acting by the whole cast could be put on a scale and balanced perfectly between overacting and underacting.,holdout
+515,restaurants,negative,Any grandmother can make a roasted chicken better than this one.,train
+516,restaurants,negative,"Main thing I didn't enjoy is that the crowd is of older crowd, around mid 30s and up.",train
+517,movies,negative,there are so many problems i dont know where to start.,train
+518,movies,negative,Rating: 1 out of 10.,train
+519,products,negative,Not nearly as good looking as the AMAZON picture makes it look.,train
+520,products,negative,Trying to make a call on these is an exercise in frustration.,train
+521,movies,positive,I really liked that.,train
+522,movies,positive,""" The structure of this film is easily the most tightly constructed in the history of cinema.",train
+523,products,positive,"Other than that, the leather is nice and soft; the fit is very tight; the cut out for the face is a good shape.",train
+524,restaurants,positive,They really want to make your experience a good one.,holdout
+525,movies,positive,The cast of veteran actors are more than just a nostalgia trip.,holdout
+526,movies,negative,The movie has almost no action scenes in it and very little comedy.,holdout
+527,products,positive,A lot of websites have been rating this a very good phone and so do I.,holdout
+528,products,negative,It looses connection to the phone even when it is within a couple feet between the two.,train
+529,restaurants,negative,Hard to judge whether these sides were good because we were grossed out by the melted styrofoam and didn't want to eat it for fear of getting sick.,train
+530,products,negative,"However, the keypads are so tinny that I sometimes reach the wrong buttons.",train
+531,movies,negative,Not even good for camp value!,train
+532,movies,positive,This if the first movie I've given a 10 to in years.,train
+533,restaurants,negative,This one is simply a disappointment.,holdout
+534,products,negative,"I get absolutely horrible reception in my apartment, where with other phones I have not had this problem.",train
+535,movies,negative,"I particularly remember my senses being assaulted by strident cords of music that would blare out with very little warning, and even less meaning.",train
+536,restaurants,negative,"I find wasting food to be despicable, but this just wasn't food.",train
+537,products,negative,The ear buds only play music in one ear.,train
+538,movies,positive,The movie had you on the edge of your seat and made you somewhat afraid to go to your car at the end of the night.,holdout
+539,products,positive,Does everything it should and more.,train
+540,products,positive,"It is super charged up for use as a small hybrid palmtop/camera/cellphone, and excels in those roles.",train
+541,restaurants,negative,I guess maybe we went on an off night but it was disgraceful.,train
+542,products,positive,The reception through this headset is excellent.,train
+543,products,negative,The first thing that happened was that the tracking was off.,holdout
+544,products,negative,Also the area where my unit broke).- I'm not too fond of the magnetic strap.,train
+545,restaurants,positive,"The staff is great, the food is delish, and they have an incredible beer selection.",train
+546,restaurants,positive,I don't know what kind it is but they have the best iced tea.,train
+547,restaurants,negative,Service was slow and not attentive.,holdout
+548,products,positive,A usable keyboard actually turns a PDA into a real-world useful machine instead of just a neat gadget.,train
+549,movies,negative,This film tries to be a serious and sophisticated thriller/horror flick and it fails miserably.,holdout
+550,movies,positive,"I loved this movie it was a great portrayal of a family who had it's share of ups and down, but in the end they knew that special love they had for each other.",train
+551,products,negative,I would have given no star if I was able.,train
+552,products,negative,What a waste of money and time!.,holdout
+553,products,positive,I received my headset in good time and was happy with it.,holdout
+554,products,negative,Its reception is very very poor.,holdout
+555,restaurants,negative,What a mistake that was!,holdout
+556,movies,positive,I am so thrilled after seeing a movie like this.,holdout
+557,products,positive,Very good stuff for the price.,train
+558,movies,positive,":) Anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.",holdout
+559,products,positive,It has been a winner for us.,holdout
+560,products,positive,"Bluetooth range is good - a few days ago I left my phone in the trunk, got a call, and carried the conversation without a hitch.",holdout
+561,products,negative,I received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,train
+562,restaurants,negative,"The food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",train
+563,restaurants,positive,I want to first say our server was great and we had perfect service.,train
+564,restaurants,negative,"No allergy warnings on the menu, and the waitress had absolutely no clue as to which meals did or did not contain peanuts.",train
+565,products,negative,"I have had this phone for over a year now, and I will tell you, its not that great.",holdout
+566,restaurants,negative,The poor batter to meat ratio made the chicken tenders very unsatisfying.,train
+567,products,negative,Same problem as others have mentioned.,train
+568,restaurants,positive,And service was super friendly.,train
+569,restaurants,negative,The cashier had no care what so ever on what I had to say it still ended up being wayyy overpriced.,train
+570,products,negative,Could not get strong enough signal.,train
+571,products,negative,The battery life is highly unacceptable.,train
+572,products,negative,"As an earlier review noted, plug in this charger and nothing happens.",holdout
+573,restaurants,negative,I won't try going back there even if it's empty.,train
+574,movies,negative,I can't see how this movie can be an inspiration to anyone to come out or overcome fear and rejection.,train
+575,restaurants,positive,Delicious and I will absolutely be back!,train
+576,movies,positive,This movie is great--especially if you enjoy visual arts.,train
+577,movies,negative,The script is horrendously stupid.,train
+578,movies,negative,The lighting is awful.,train
+579,products,negative,DO NOT PURCHASE THIS PHONE.,holdout
+580,restaurants,negative,"It was a bit too sweet, not really spicy enough, and lacked flavor.",train
+581,restaurants,negative,I came back today since they relocated and still not impressed.,train
+582,products,negative,"I also didn't like the ""on"" button, it felt like it would crack with use.",train
+583,products,positive,I would recommend it.,train
+584,restaurants,positive,The owners are super friendly and the staff is courteous.,holdout
+585,movies,positive,"He is one of my favourite directors, and one of the most talented directors in the history of cinema.",train
+586,restaurants,positive,Four stars for the food & the guy in the blue shirt for his great vibe & still letting us in to eat !,holdout
+587,restaurants,negative,I as well would've given godfathers zero stars if possible.,train
+588,restaurants,negative,Spend your money elsewhere.,train
+589,movies,positive,I would have casted her in that role after ready the script.,train
+590,movies,negative,It's this pandering to the audience that sabotages most of his films.,holdout
+591,restaurants,positive,A great way to finish a great.,train
+592,movies,positive,I advise you to look out for it.,holdout
+593,movies,positive,The music in the film is really nice too.,holdout
+594,restaurants,positive,"I ate there twice on my last visit, and especially enjoyed the salmon salad.",train
+595,restaurants,positive,Service is also cute.,holdout
+596,restaurants,positive,This is an unbelievable BARGAIN!,train
+597,restaurants,positive,The atmosphere here is fun.,holdout
+598,movies,negative,This short film certainly pulls no punches.,holdout
+599,restaurants,negative,We sat another ten minutes and finally gave up and left.,holdout
+600,movies,negative,"Even allowing for poor production values for the time (1971) and the format (some kind of mini-series), this is baaaaaad.",train
+601,movies,negative,"This movie is a solid example of a bad plot and a very, very bad idea all the way.",train
+602,restaurants,positive,Their steaks are 100% recommended!,train
+603,products,positive,Plan on ordering from them again and again.,train
+604,restaurants,negative,Not good by any stretch of the imagination.,train
+605,products,positive,"Well packaged, arrived on time, and works as intended.",holdout
+606,movies,negative,The story line is totally predictable.,train
+607,restaurants,negative,Bland and flavorless is a good way of describing the barely tepid meat.,train
+608,products,positive,A pretty good product.,train
+609,products,negative,I didn't think that the instructions provided were helpful to me.,holdout
+610,restaurants,negative,I've had better bagels from the grocery store.,train
+611,products,positive,"I have used several phone in two years, but this one is the best.",holdout
+612,products,negative,"Bluetooth does not work, phone locks up, screens just flash up and now it just makes calls randomly while in my pocket locked.",holdout
+613,restaurants,positive,"Every time I eat here, I see caring teamwork to a professional degree.",holdout
+614,movies,negative,"Both films are terrible, but to the credit of the 1986 version, it was watchable.",holdout
+615,restaurants,positive,Will go back next trip out.,holdout
+616,products,positive,It finds my cell phone right away when I enter the car.,holdout
+617,products,positive,Best I've found so far .... I've tried 2 other bluetooths and this one has the best quality (for both me and the listener) as well as ease of using.,train
+618,movies,negative,"He can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.",train
+619,products,negative,I advise EVERYONE DO NOT BE FOOLED!,train
+620,movies,positive,"It showed exactly how the government and the scientist argued for humanity and the reasons of the ""gadget"".",train
+621,restaurants,positive,The nachos are a MUST HAVE!,holdout
+622,restaurants,negative,They dropped more than the ball.,train
+623,products,negative,Due to this happening on every call I was forced to stop using this headset.,train
+624,products,positive,"Comfortable fit - you need your headset to be comfortable for at least an hour at a time, if not for an entire day.",train
+625,products,negative,Avoid this one if you can.,train
+626,movies,positive,"If you have not seen this movie, I definitely recommend it!",train
+627,movies,positive,See it with your kids if you have a chance--it will open up some amazing dialog about how far race relations have come in the last 50 years.,train
+628,movies,positive,I rather enjoyed it.,train
+629,movies,positive,"Personally, I think it shows that people should learn to find a compromise them self without involving other people into issue.",train
+630,movies,positive,"This film highlights the fundamental flaws of the legal process, that it's not about discovering guilt or innocence, but rather, is about who presents better in court.",train
+631,products,positive,Nice headphones for the price and they work great!,train
+632,products,negative,The instructions didn't explain that a microphone jack could be used.,train
+633,restaurants,negative,Their frozen margaritas are WAY too sugary for my taste.,train
+634,products,negative,Can't store anything but phone numbers to SIM.,train
+635,restaurants,positive,The sergeant pepper beef sandwich with auju sauce is an excellent sandwich as well.,holdout
+636,movies,negative,"Then scene where they debated whether or not to sack the trumpeter (who falsely was accused for the murder) is pure horror, really stupid.",train
+637,movies,negative,I'm so sorry but I really can't recommend it to anyone.,train
+638,restaurants,positive,"To summarize... the food was incredible, nay, transcendant... but nothing brings me joy quite like the memory of the pneumatic condiment dispenser.",train
+639,movies,negative,There aren't death scenes like in previous movies and the f/x are terrible.,holdout
+640,products,negative,Not loud enough and doesn't turn on like it should.,holdout
+641,movies,positive,Her role was played well.,train
+642,restaurants,positive,"As for the service: I'm a fan, because it's quick and you're being served by some nice folks.",train
+643,restaurants,negative,Food was average at best.,holdout
+644,restaurants,positive,This is the place where I first had pho and it was amazing!!,holdout
+645,restaurants,positive,Server did a great job handling our large rowdy table.,train
+646,movies,negative,"As for the killer, don't expect anything original or even remotely frightening.",holdout
+647,movies,positive,Waste your money on this game.,train
+648,products,positive,Its a total package.,holdout
+649,movies,positive,The stories were powerful explorations of the nature of man and of art.,holdout
+650,products,negative,it did not work in my cell phone plug i am very up set with the charger!.,train
+651,products,positive,)Setup couldn't have been simpler.,train
+652,movies,negative,I hate movies like that.,train
+653,movies,negative,There were too many close ups.,train
+654,restaurants,positive,I could eat their bruschetta all day it is devine.,holdout
+655,restaurants,positive,"Went in for happy hour, great list of wines.",train
+656,products,positive,I own 2 of these cases and would order another.,train
+657,restaurants,negative,It was a huge awkward 1.5lb piece of cow that was 3/4ths gristle and fat.,holdout
+658,restaurants,positive,Best tacos in town by far!!,train
+659,restaurants,positive,"A couple of months later, I returned and had an amazing meal.",holdout
+660,products,negative,The only thing that disappoint me is the infra red port (irda).,train
+661,products,positive,It worked very well.,train
+662,restaurants,negative,"If it were possible to give them zero stars, they'd have it.",train
+663,products,negative,Having trouble with volume.,holdout
+664,movies,positive,"If good intentions made a film great, then this film might be one of the greatest films ever made.",holdout
+665,products,negative,Plug was the wrong size.,holdout
+666,products,negative,I don't think it would hold it too securly on your belt.,train
+667,restaurants,negative,The refried beans that came with my meal were dried out and crusty and the food was bland.,train
+668,products,positive,The headsets are easy to use and everyone loves them.,holdout
+669,products,negative,Basically the service was very bad.,train
+670,products,positive,Perfect for the PS3.,train
+671,products,positive,"Sound quality on both end is excellent, I use headset to call my wife and ask my wife to use headset to call me !2.",train
+672,products,positive,"It is well made, easy to access the phone and has a handy, detachable belt clip.",holdout
+673,movies,positive,"I loved it, it was really scary.",holdout
+674,movies,negative,To call this movie a drama is ridiculous!,holdout
+675,products,positive,I recommend iGo to anyone with different brand cell phones/mp3 players in the family.,train
+676,movies,positive,It rocked my world and is certainly a must see for anyone with no social or physical outlets.,train
+677,restaurants,negative,I seriously cannot believe that the owner has so many unexperienced employees that all are running around like chickens with their heads cut off.,train
+678,movies,negative,"Aside from it's terrible lead, this film has loads of other debits.",train
+679,movies,negative,"It's dumb and pointless, and a complete waste of time.",train
+680,restaurants,positive,The chefs were friendly and did a good job.,train
+681,restaurants,positive,"Great food for the price, which is very high quality and house made.",holdout
+682,products,negative,"A must study for anyone interested in the ""worst sins"" of industrial design.",holdout
+683,movies,negative,There's also enough hypocrisy in this film to make me vomit.,holdout
+684,restaurants,positive,I *heart* this place.,holdout
+685,restaurants,positive,Those burgers were amazing.,train
+686,movies,negative,"But this movie is not funny, considering the ridiculousness of it.",train
+687,movies,negative,The dialogue is atrocious.,train
+688,products,negative,It always cuts out and makes a beep beep beep sound then says signal failed.,train
+689,restaurants,positive,"Great atmosphere, friendly and fast service.",train
+690,products,negative,I've missed numerous calls because of this reason.,train
+691,movies,positive,"An instant classic, with a great soundtrack and a catchy song during the ending credits.",train
+692,movies,positive,In a most wonderful location lies a story of contrast.,holdout
+693,restaurants,negative,Just don't know why they were so slow.,train
+694,restaurants,positive,The waitresses are very friendly.,train
+695,products,positive,much better than the hard plastic cases.,train
+696,products,positive,Excellent hands free tool.,train
+697,movies,positive,"I was totally fascinated by the music, the dancing... everything.",train
+698,restaurants,positive,5 stars for the brick oven bread app!,train
+699,movies,negative,The script looks as if only a rough draft was written and shooting began before a finished script was completed.,holdout
+700,products,positive,"It is light, easy to use, and has very clear reception and transmission.",train
+701,movies,positive,"After watching this film, I wanted to learn more about the works of this artist.",train
+702,restaurants,negative,"Overall, I don't think that I would take my parents to this place again because they made most of the similar complaints that I silently felt too.",train
+703,restaurants,positive,Pretty cool I would say.,train
+704,restaurants,negative,Waitress was a little slow in service.,train
+705,restaurants,negative,"My brother in law who works at the mall ate here same day, and guess what he was sick all night too.",train
+706,products,positive,"No ear loop needed, it's tiny and the sound is great.",train
+707,restaurants,positive,"Give it a try, you will be happy you did.",train
+708,products,positive,Excellent wallet type phone case.,train
+709,products,negative,You never know if you pushed it hard enough or the right number of times for the function you want or not.,train
+710,restaurants,positive,"Thus far, have only visited twice and the food was absolutely delicious each time.",train
+711,products,negative,Battery has no life.,train
+712,movies,positive,She carries the movie well.,train
+713,products,positive,Very good quality though,holdout
+714,products,negative,Don't make the same mistake that I did and please don't buy this phone.,holdout
+715,products,positive,All in all I think it was a good investment.,holdout
+716,restaurants,positive,This is a good joint.,holdout
+717,movies,negative,"So I am here to warn you--DO NOT RENT THIS MOVIE, it is the dumbest thing you have never seen!",train
+718,restaurants,negative,"It was attached to a gas station, and that is rarely a good sign.",train
+719,restaurants,negative,I checked out this place a couple years ago and was not impressed.,train
+720,movies,negative,It was just too horrible.,holdout
+721,restaurants,negative,We waited an hour for what was a breakfast I could have done 100 times better at home.,holdout
+722,movies,negative,I can't believe there's even a sequel to this!,holdout
+723,movies,positive,"Each track commands sentiment, actually contributing to the scenes and characters.",train
+724,products,negative,You also cannot take pictures with it in the case because the lense is covered.,holdout
+725,movies,positive,The scenes are often funny and occasionally touching as the characters evaluate their lives and where they are going.,train
+726,restaurants,positive,"The guys all had steaks, and our steak loving son who has had steak at the best and worst places said it was the best steak he's ever eaten.",train
+727,movies,positive,"Still, it makes up for all of this with a super ending that depicts a great sea vessel being taken out by the mighty frost.",holdout
+728,movies,negative,It's like a bad two hour TV movie.,train
+729,movies,negative,The problem was the script.,train
+730,movies,positive,I saw this short film on HBO the other day and absolutely loved it.,train
+731,movies,positive,I enjoyed reading this book to my children when they were little.,train
+732,restaurants,negative,Not much seafood and like 5 strings of pasta at the bottom.,train
+733,movies,positive,It is rare when a film-maker takes the time to tell a worthy moral tale with care and love that doesn't fall into the trap of being overly syrupy or over indulgent.,train
+734,restaurants,negative,"i felt insulted and disrespected, how could you talk and judge another human being like that?",train
+735,restaurants,positive,If you haven't gone here GO NOW!,train
+736,movies,negative,"There was a few pathetic attempts to give the characters some depth, but it didn't really work into the rest of the plot.",train
+737,movies,negative,The visual effects were AWFUL.,holdout
+738,restaurants,negative,I've never been treated so bad.,train
+739,movies,negative,I'm not sure what he was trying to do with this film.,train
+740,products,negative,Dont waste your money...,train
+741,products,negative,"If you like a loud buzzing to override all your conversations, then this phone is for you!",train
+742,restaurants,negative,The food was terrible.,train
+743,products,negative,"A week later after I activated it, it suddenly died.",holdout
+744,restaurants,positive,"Love this place, hits the spot when I want something healthy but not lacking in quantity or flavor.",holdout
+745,restaurants,negative,This was like the final blow!,train
+746,restaurants,negative,Spend your money and time some place else.,holdout
+747,restaurants,negative,And then tragedy struck.,train
+748,restaurants,negative,"Bad day or not, I have a very low tolerance for rude customer service people, it is your job to be nice and polite, wash dishes otherwise!!",holdout
+749,products,negative,Kind of flops around.,train
+750,movies,negative,"In fact, this stinker smells like a direct-to-video release.",train
+751,products,positive,This is a beautiful phone.,holdout
+752,products,negative,"Also, if your phone is dropped, this case is not going to save it, specially when dropped face down.",train
+753,products,positive,clipping this to your belt will deffinitely make you feel like 50 cent's up-and-coming.,train
+754,movies,positive,He's a national treasure.,train
+755,movies,positive,Still it's quite interesting and entertaining to follow.,train
+756,products,negative,"I can barely ever hear on it and am constantly saying ""what?""",holdout
+757,restaurants,positive,The goat taco didn't skimp on the meat and wow what FLAVOR!,holdout
+758,restaurants,negative,The real disappointment was our waiter.,train
+759,restaurants,positive,The jalapeno bacon is soooo good.,train
+760,movies,positive,The memories are murky but I can only say that I enjoyed every single episode and product related to the show.,train
+761,products,negative,I'm very disappointed with my decision.,holdout
+762,restaurants,negative,Don't waste your time here.,holdout
+763,restaurants,negative,I left with a stomach ache and felt sick the rest of the day.,train
+764,restaurants,positive,The seafood was fresh and generous in portion.,train
+765,movies,positive,The cinematography is simply stunning (to say the least) and the fx are nothing if not state-of-the-art.,holdout
+766,restaurants,positive,"In fact I'm going to round up to 4 stars, just because she was so awesome.",holdout
+767,products,negative,Save your money.... I've had this item for 11 months now.,holdout
+768,restaurants,positive,Both of the egg rolls were fantastic.,train
+769,restaurants,negative,"We got sitting fairly fast, but, ended up waiting 40 minutes just to place our order, another 30 minutes before the food arrived.",holdout
+770,movies,negative,I guess that nobody at the network that aired this dribble watched it before putting it on.,holdout
+771,products,positive,It has all the features I want,train
+772,restaurants,negative,It sure does beat the nachos at the movies but I would expect a little bit more coming from a restaurant.,train
+773,products,negative,"I have this phone and it is a thorn in my side, I really abhor it.",holdout
+774,movies,negative,"If you do go see this movie, bring a pillow or a girlfriend/boyfriend to keep you occupied through out.",holdout
+775,movies,negative,"And the rest of it just sits there being awful... with soldiers singing songs about the masculinity they pledge themselves to, hairsplitting about purity, the admiration of swords, etc.",train
+776,movies,positive,My 8/10 score is mostly for the plot.,train
+777,restaurants,positive,"Seriously flavorful delights, folks.",train
+778,movies,negative,The story is beyond stupid.,holdout
+779,movies,positive,Three of the most visually appealing movies i've ever seen.,train
+780,products,negative,All it took was one drop from about 6 inches above the kitchen counter and it was cracked.I am not impressed and I am not laughing.,train
+781,restaurants,negative,Waited 2 hours & never got either of our pizzas as many other around us who came in later did!,train
+782,movies,negative,The secondary plot line is incomprehensible and its relation to the primary plot line is mystifying.,train
+783,restaurants,positive,"This place is pretty good, nice little vibe in the restaurant.",train
+784,movies,positive,"It features an outlandish array of memorable, psychotic but lovable nuts.",train
+785,restaurants,negative,I've had better atmosphere.,train
+786,products,negative,I purchased this and within 2 days it was no longer working!!!!!!!!!,holdout
+787,movies,negative,"The plot - well, I said I'd let that one go.",train
+788,restaurants,positive,This is some seriously good pizza and I'm an expert/connisseur on the topic.,holdout
+789,movies,positive,") a happy, wonderful, feel good ending!",train
+790,restaurants,positive,The steaks are all well trimmed and also perfectly cooked.,train
+791,movies,negative,"It's an empty, hollow shell of a movie.",train
+792,products,negative,Disappointing accessory from a good manufacturer.,train
+793,movies,positive,"It handles some tough issues with dignity and grace, and, of course, has (shocking spoiler here!",holdout
+794,products,negative,So I basically threw my money out the window for nothing.,holdout
+795,movies,negative,This movie totally grates on my nerves.,train
+796,products,positive,Phone now holds charge like it did when it was new.,train
+797,movies,positive,Definitely worth checking out.,train
+798,movies,negative,The guy who said he's had better dialogue with his potted plants has it right.,holdout
+799,products,positive,"Overall, I am psyched to have a phone which has all my appointments and contacts in and gets great reception.",train
+800,movies,positive,"Both actors truly understand and become their particular character, delivering a convincing, sincere performance.",train
+801,movies,negative,"The worst, sappiest dialogue... I could go on and on.",train
+802,restaurants,negative,My fella got the huevos rancheros and they didn't look too appealing.,holdout
+803,products,negative,Don't waste your $$$ on this one.,train
+804,movies,positive,"One of the best mexican movies ever!, and one of the less understood, even by mexican themselves, no matter how identified the should have felt with it.",holdout
+805,movies,positive,Thanks good a movie like this was done and released.,train
+806,movies,positive,I struggle to find anything bad to say about it.,train
+807,movies,negative,I was very disappointed in the movie.,train
+808,products,positive,Timely shipment and quality product.,holdout
+809,movies,negative,Glad I didn't pay to see it.,train
+810,restaurants,positive,Nice blanket of moz over top but i feel like this was done to cover up the subpar food.,train
+811,products,negative,"However, BT headsets are currently not good for real time games like first-person shooters since the audio delay messes me up.",train
+812,products,positive,Great sound and service.,train
+813,products,negative,So there is no way for me to plug it in here in the US unless I go by a converter.,holdout
+814,products,negative,This phone might well be the worst I've ever had in any brand.,holdout
+815,restaurants,positive,We had 7 at our table and the service was pretty fast.,train
+816,products,positive,The reception has been generally good.,train
+817,movies,positive,Everything from acting to cinematography was solid.,holdout
+818,movies,positive,"A very good film indeed, about great and unconditional love.",train
+819,movies,positive,"Totally different, with loads of understatement and black comedy, this is a film few get to see, but those who do will remember it.",holdout
+820,restaurants,negative,"too bad cause I know it's family owned, I really wanted to like this place.",holdout
+821,movies,negative,But this movie is definitely a below average rent.,train
+822,restaurants,positive,"He also came back to check on us regularly, excellent service.",holdout
+823,products,positive,Much less than the jawbone I was going to replace it with.,train
+824,movies,positive,But it picked up speed and got right to the point.,train
+825,movies,negative,Not a pleasant voyage of self-discovery.,train
+826,products,negative,I recently had problems where I could not stay connected for more than 10 minutes before being disconnected.,train
+827,restaurants,positive,The portion was huge!,train
+828,restaurants,negative,Food quality has been horrible.,train
+829,restaurants,negative,The place was not clean and the food oh so stale!,holdout
+830,products,positive,"The screen size is big, key pad lit well enough, and the camera quality is excellent for a camera phone.",holdout
+831,movies,positive,All the characters in this film are tremendously well played.,train
+832,movies,negative,Maybe there would be a reasonable explanation for this atrocity.,holdout
+833,restaurants,negative,The waiter wasn't helpful or friendly and rarely checked on us.,holdout
+834,products,positive,The only good thing was that it fits comfortably on small ears.,train
+835,restaurants,positive,You won't be disappointed.,train
+836,products,positive,"But despite these few flaws, this case is of exceptional quality and well worth the additional costs of owning an official OEM product.",holdout
+837,movies,positive,The movie was very interesting from beginning to the end.,holdout
+838,products,positive,I love being able to use one headset for both by land-line and cell.,train
+839,movies,negative,Nothing at all to recommend.,train
+840,restaurants,negative,And it was way to expensive.,train
+841,restaurants,positive,"Also were served hot bread and butter, and home made potato chips with bacon bits on top....very original and very good.",holdout
+842,movies,negative,"This convention never worked well in the past, and certainly doesn't work here.",train
+843,movies,negative,"However, this didn't make up for the fact that overall, this was a tremendously boring movie.",holdout
+844,movies,negative,"I felt asleep the first time I watched it, so I can recommend it for insomniacs.",train
+845,movies,positive,And I really did find them funny.,train
+846,restaurants,positive,"All in all, I can assure you I'll be back.",holdout
+847,products,positive,"It seems completely secure, both holding on to my belt, and keeping the iPhone inside.",holdout
+848,restaurants,positive,This place receives stars for their APPETIZERS!!!,holdout
+849,movies,negative,"The results, well, are a shame.",train
+850,restaurants,negative,This place lacked style!!,train
+851,products,negative,So I had to take the battery out of the phone put it all back together and then restart it.,train
+852,restaurants,negative,"The chicken dishes are OK, the beef is like shoe leather.",holdout
+853,movies,negative,I had to walk out of the theatre for a few minutes just to get some relief!,train
+854,restaurants,positive,This place is awesome if you want something light and healthy during the summer.,train
+855,products,negative,"However, the ear pads come off easily and after only one week I lost one.",train
+856,restaurants,positive,"This isn't a small family restaurant, this is a fine dining establishment.",train
+857,restaurants,positive,"I have eaten here multiple times, and each time the food was delicious.",train
+858,products,positive,This phone is slim and light and the display is beautiful.,holdout
+859,products,positive,I got this phone on reccomendation from a relative and I'm glad I did.,holdout
+860,movies,positive,"I won't spoil it, but the ending in pretty amazing.",train
+861,products,negative,I'm trying to return it for a refund.,train
+862,movies,negative,There was absolutely no warmth or charm to these scenes or characters.,train
+863,movies,positive,"Some applause should be given to the ""prelude"" however.",train
+864,products,positive,"It has a great camera thats 2MP, and the pics are nice and clear with great picture quality.",train
+865,movies,negative,The film is way too long.,holdout
+866,products,positive,Its well-designed and very sharp -- the blue is a very nice color.,train
+867,movies,positive,If you want a real scare rent this one!,train
+868,restaurants,positive,Just had lunch here and had a great experience.,train
+869,restaurants,positive,"The staff is super nice and very quick even with the crazy crowds of the downtown juries, lawyers, and court staff.",holdout
+870,movies,negative,"Instead, we got a bore fest about a whiny, spoiled brat babysitting.",train
+871,products,positive,Product is exactly as described.,train
+872,restaurants,positive,"The food was very good and I enjoyed every mouthful, an enjoyable relaxed venue for couples small family groups etc.",holdout
+873,products,negative,I kept catching the cable on the seat and I had to pull the phone out to turn it on an off.,train
+874,restaurants,positive,"I had strawberry tea, which was good.",train
+875,movies,negative,Watching washing machine twirling around wouldn't hurt your eyes as much as this show.,holdout
+876,restaurants,negative,I'm not sure how long we stood there but it was long enough for me to begin to feel awkwardly out of place.,holdout
+877,restaurants,positive,"Also there are combos like a burger, fries, and beer for 23 which is a decent deal.",holdout
+878,movies,negative,I was left shattered from the experience of watching this 'film' and I took a good two hours to fully recover.,holdout
+879,products,positive,Great product and price.,train
+880,products,negative,The BT headset was such a disapoinment.,train
+881,movies,positive,"It never condescends, all the characters have good genuine hearts and believable problems.",train
+882,movies,negative,"If you act in such a film, you should be glad that you're gonna drift away from earth as far as possible!",holdout
+883,products,positive,But it does get better reception and clarity than any phone I've had before.,holdout
+884,products,positive,I highly recommend this device to everyone!,train
+885,restaurants,positive,"Our server was very nice, and even though he looked a little overwhelmed with all of our needs, he stayed professional and friendly until the end.",train
+886,restaurants,positive,Great food and great service in a clean and friendly setting.,holdout
+887,restaurants,positive,The ambience is wonderful and there is music playing.,holdout
+888,products,negative,Awkward to use and unreliable.,train
+889,products,positive,I was looking for this headset for a long time and now that I've got it I couldn't be happier.,train
+890,restaurants,negative,I waited and waited.,train
+891,movies,positive,The characters were all funny and had the peculiarity of not having a true lead character.,train
+892,movies,positive,"It was very popular when I was in the cinema, a good house and very good reactions and plenty of laughs.",train
+893,products,negative,"If you don't find it, too bad, as again the unit comes with one earpad only.I would not recommend this to anyone.",holdout
+894,restaurants,positive,From what my dinner companions told me...everything was very fresh with nice texture and taste.,train
+895,movies,positive,"This is a very ""right on case"" movie that delivers everything almost right in your face.",train
+896,restaurants,negative,"It lacked flavor, seemed undercooked, and dry.",holdout
+897,restaurants,positive,Couldn't ask for a more satisfying meal.,train
+898,movies,positive,Don't be afraid of subtitles........ its worth a little aversion therapy 10/10,holdout
+899,restaurants,negative,I had about two bites and refused to eat anymore.,holdout
+900,movies,positive,"There is, however, some pretty good acting (at least, for this type of film).",train
+901,restaurants,negative,This place deserves no stars.,train
+902,products,positive,Arrived quickly and much less expensive than others being sold.,train
+903,movies,negative,All in all its an insult to one's intelligence and a huge waste of money.,holdout
+904,products,positive,"I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.",train
+905,movies,negative,"The plot doesn't hang together at all, and the acting is absolutely appalling.",holdout
+906,products,positive,I've had this for nearly 2 years and it has worked great for me.,train
+907,movies,negative,"Long, whiny and pointless.",train
+908,movies,negative,One character is totally annoying with a voice that gives me the feeling of fingernails on a chalkboard.,train
+909,products,positive,This fixes all the problems.,holdout
+910,restaurants,positive,Now the pizza itself was good the peanut sauce was very tasty.,train
+911,restaurants,negative,The service was extremely slow.,train
+912,products,positive,They have been around for years and carries the highest quality of anti-glare screen protector that I have found to date.,holdout
+913,movies,positive,I didn't realize how wonderful the short really is until the last two scenes.,holdout
+914,movies,positive,"The fact is, this film is a wonderful, heartwarming tale about two people chasing their dreams.",train
+915,products,positive,W810i is just SUPERB.,holdout
+916,restaurants,positive,Everyone is treated equally special.,holdout
+917,restaurants,negative,The service was a bit lacking.,train
+918,products,positive,The volume for the ringer is REAL good (you have choices how loud).,holdout
+919,movies,negative,Which has more depth and character than the man underneath it.,train
+920,movies,negative,"The story is lame, not interesting and NEVER really explains the sinister origins of the puppets.",train
+921,restaurants,negative,This place should honestly be blown up.,holdout
+922,movies,positive,"I found this move beautiful, enjoyable, and uplifting.",train
+923,movies,positive,"It's a gloriously fun, fast paced and fairly accurate portrayal of the night of a raver.",train
+924,products,positive,"I am pairing this with my iphone, and I could not be happier with it so far.",train
+925,restaurants,positive,Last night was my second time dining here and I was so happy I decided to go back!,train
+926,products,positive,And I just love the colors!,holdout
+927,products,positive,The headset fulfills my requirements so I am happy with my purchase.,train
+928,movies,positive,I totally and absolutely recommend this movie to anyone who likes good wholesome family movies because that is exactly what this is.,holdout
+929,restaurants,positive,definitely will come back here again.,train
+930,restaurants,negative,!....THE OWNERS REALLY REALLY need to quit being soooooo cheap let them wrap my freaking sandwich in two papers not one!,train
+931,movies,negative,"A very, very, very slow-moving, aimless movie about a distressed, drifting young man.",holdout
+932,movies,positive,Both do good jobs and are quite amusing.,holdout
+933,products,negative,There's really nothing bad I can say about this headset.,train
+934,restaurants,positive,Update.....went back for a second time and it was still just as amazing,train
+935,products,positive,This is a great little item.,train
+936,products,positive,Very pleased with this headset.,train
+937,products,negative,I had to purchase a different case.,train
+938,restaurants,positive,They also have the best cheese crisp in town.,train
+939,movies,positive,The movie is full of wonderful dancing (hence the title!,train
+940,products,negative,Can't upload ringtones from a third party.,train
+941,products,positive,This battery is an excellent bargain!,train
+942,restaurants,positive,Very good lunch spot.,train
+943,movies,positive,This is high adventure at its best.,train
+944,restaurants,negative,After two I felt disgusting.,train
+945,restaurants,positive,"Great food and service, huge portions and they give a military discount.",train
+946,movies,negative,The jerky camera movements were also annoying.,train
+947,products,negative,The commercials are the most misleading.,holdout
+948,restaurants,positive,"Both of them were truly unbelievably good, and I am so glad we went back.",train
+949,restaurants,positive,"Phenomenal food, service and ambiance.",train
+950,products,positive,It is the best charger I have seen on the market yet.,train
+951,movies,negative,"I wish I could enter negative values, admins?",train
+952,products,negative,This is the first phone I've had that has been so cheaply made.,holdout
+953,restaurants,positive,The sweet potato tots were good but the onion rings were perfection or as close as I have had.,holdout
+954,restaurants,negative,We could not believe how dirty the oysters were!,train
+955,products,positive,The phone can also take great pictures and even video clips.,train
+956,restaurants,positive,An extensive menu provides lots of options for breakfast.,train
+957,movies,negative,I highly doubt that anyone could ever like this trash.,train
+958,movies,negative,"It probably would have been better if the director hadn't spent most of the movie showcasing his own art work, which really isn't that noteworthy.",train
+959,movies,positive,A film not easily forgotten.,train
+960,movies,negative,"But whatever it was that cost them so much, it didn't translate to quality, that's for sure.",train
+961,restaurants,positive,I love their fries and their beans.,train
+962,movies,positive,"Overall, the film is interesting and thought-provoking.",train
+963,movies,positive,I keep watching it over and over.,holdout
+964,restaurants,positive,Great service and food.,train
+965,movies,positive,Fans of the genre will be in heaven.,train
+966,movies,negative,"The movie lacks visual interest, drama, expression of feeling, and celebration of the very patriotism that underlines the narrative.",train
+967,movies,negative,This movie is terrible.,train
+968,restaurants,negative,walked in and the place smelled like an old grease trap and only 2 others there eating.,holdout
+969,movies,negative,I've seen soap operas more intelligent than this movie.,train
+970,products,positive,"Looks great and is strong.""",train
+971,movies,negative,The plot is nonsense that doesn't interest in the slightest way or have any uniqueness to it.,holdout
+972,products,negative,Oh and I forgot to also mention the weird color effect it has on your phone.,train
+973,products,negative,These products cover up the important light sensor above the ear outlet.,train
+974,restaurants,positive,Service was very prompt.,train
+975,movies,positive,"It is an excellent drama, an excellent thriller, and an excellent film.",train
+976,products,positive,"Good product, good seller.",train
+977,products,negative,"That's a huge design flaw (unless I'm not using it correctly, which I don't think is the case).",train
+978,products,negative,"Then I exchanged for the same phone, even that had the same problem.",train
+979,restaurants,negative,As a sushi lover avoid this place by all means.,train
+980,products,positive,"It holds a charge for a long time, is reasonably comfortable under long-wearing conditions and the quality of sound is tremendous.",holdout
+981,restaurants,negative,My gyro was basically lettuce only.,train
+982,products,negative,No buyers remorse on this one!.,train
+983,restaurants,positive,Waitress was sweet and funny.,holdout
+984,products,negative,"Plus, I seriously do not believe it is worth its steep price point.",train
+985,movies,negative,"It's a mediocre, miserable, hollow, laughable and predictable piece of garbage.",train
+986,restaurants,negative,The only downside is the service.,holdout
+987,products,positive,"you can even take self portraits with the outside (exterior) display, very cool.",holdout
+988,movies,negative,"This gets a 1 out of 10, simply because there's nothing lower.",train
+989,products,negative,"Using all earpieces, left or right, this thing will not stay on my ear.",holdout
+990,movies,negative,By the time the pyromaniac waylaid the assistant I was bored and didn't care what happened next and so I switched off.,train
+991,products,negative,In my house I was getting dropped coverage upstairs and no coverage in my basement.,train
+992,restaurants,positive,The bartender was also nice.,train
+993,movies,positive,"The result is a powerhouse achievement, made more timely now perhaps because of our culture's disturbing fascination with celebrity, and it's distorted interpretations of fame.",train
+994,restaurants,negative,If someone orders two tacos don't' you think it may be part of customer service to ask if it is combo or ala cart?,holdout
+995,products,negative,"What possesed me to get this junk, I have no idea...",holdout
+996,movies,positive,"It's a fresh, subtle, and rather sublime effect.",holdout
+997,restaurants,positive,Our server was very nice and attentive as were the other serving staff.,holdout
+998,restaurants,positive,So good I am going to have to review this place twice - once hereas a tribute to the place and once as a tribute to an event held here last night.,train
+999,restaurants,negative,The service was terrible though.,holdout
+1000,movies,negative,"Not frightening in the least, and barely comprehensible.",holdout
+1001,movies,negative,Even the squibs look awful.,train
+1002,products,positive,"Simple, lightweight and great fit.",train
+1003,restaurants,negative,Food was below average.,holdout
+1004,restaurants,positive,Ample portions and good prices.,train
+1005,movies,positive,I rate this movie 9/10.,holdout
+1006,products,negative,I even fully charged it before I went to bed and turned off blue tooth and wi-fi and noticed that it only had 20 % left in the morning.,train
+1007,restaurants,positive,The waitress was friendly and happy to accomodate for vegan/veggie options.,train
+1008,movies,positive,This is the kind of money that is wasted properly.,train
+1009,products,negative,Cant get the software to work with my computer.,train
+1010,restaurants,positive,"The food was great as always, compliments to the chef.",holdout
+1011,restaurants,negative,It was way over fried.,train
+1012,products,positive,These are certainly very comfortable and functionality is decent.,train
+1013,restaurants,negative,"like the other reviewer said ""you couldn't pay me to eat at this place again.""",train
+1014,products,negative,"But when I check voice mail at night, the keypad backlight turns off a few seconds into the first message, and then I'm lost.",train
+1015,products,positive,This is cool because most cases are just open there allowing the screen to get all scratched up.,train
+1016,products,negative,The design might be ergonomic in theory but I could not stand having these in my ear.,train
+1017,movies,positive,"The movie in movie situations in the beginning and through the game that is played with her by the ""acting coach"" are fascinating.",train
+1018,restaurants,negative,-My order was not correct.,train
+1019,restaurants,positive,Never had anything to complain about here.,train
+1020,movies,negative,Everything about this movie is stupid.,holdout
+1021,movies,negative,The stories were as unbelievable as the actors.,holdout
+1022,restaurants,positive,Food was great and so was the serivce!,train
+1023,movies,negative,About half way through this film I started to dislike it.,train
+1024,restaurants,negative,The manager was the worst.,train
+1025,movies,positive,"This movie contained an all-star cast, and what I loved the most was that it opened my eyes to see other actors who I haven't seen before.",train
+1026,products,positive,I gave it 5 stars because of the sound quality.,train
+1027,products,negative,"It felt too light and ""tinny."".",holdout
+1028,movies,negative,This was one of the worst films i have ever seen.,holdout
+1029,restaurants,negative,The fried rice was dry as well.,holdout
+1030,products,positive,I highly recommend these and encourage people to give them a try.,holdout
+1031,products,positive,It is so small and you don't even realize that it is there after a while of getting used to it.,train
+1032,restaurants,negative,We started with the tuna sashimi which was brownish in color and obviously wasn't fresh.,train
+1033,products,positive,I was able to do voice dialing in the car with no problem.,holdout
+1034,movies,negative,"first of all, there are enough racial stereotypes and racial jokes to offend everyone.",train
+1035,restaurants,negative,The warm beer didn't help.,train
+1036,products,positive,I have tried these cables with my computer and my iPod and it works just fine.,holdout
+1037,restaurants,positive,How awesome is that.,holdout
+1038,products,positive,This is simply the BEST bluetooth headset for sound quality!,train
+1039,products,positive,Nice design and quality.,train
+1040,restaurants,positive,Their chow mein is so good!,train
+1041,restaurants,negative,I don't think we'll be going back anytime soon.,holdout
+1042,restaurants,negative,No one at the table thought the food was above average or worth the wait that we had for it.,train
+1043,movies,positive,Later I found myself lost in the power of the film.,train
+1044,restaurants,positive,The cow tongue and cheek tacos are amazing.,train
+1045,restaurants,positive,Restaurant is always full but never a wait.,holdout
+1046,movies,positive,It's hard not to fall head-over-heels in love with that girl.,holdout
+1047,movies,negative,It is just the sort of pap that is screened in the afternoon to punish the unemployed for not having jobs.,holdout
+1048,movies,positive,"I'll put this gem up against any movie in terms of screenplay, cinematography, acting, post-production, editing, directing, or any other aspect of film-making.",holdout
+1049,restaurants,positive,I love the fact that everything on their menu is worth it.,train
+1050,products,positive,Seller shipped quickly and much cheaper than the competitors.,holdout
+1051,movies,positive,"The best scene in the movie is at the end, but I won't spoil it.",train
+1052,products,negative,"It feels poorly constructed, the menus are difficult to navigate, and the buttons are so recessed that it is difficult to push them.",holdout
+1053,products,positive,This phone is pretty sturdy and I've never had any large problems with it.,train
+1054,restaurants,negative,"The descriptions said ""yum yum sauce"" and another said ""eel sauce"", yet another said ""spicy mayo""...well NONE of the rolls had sauces on them.",train
+1055,products,positive,I have been very satisfied with this cell phone from day one.,train
+1056,restaurants,negative,The service here is fair at best.,train
+1057,movies,negative,"Then, there's the plot holes.",holdout
+1058,products,positive,"This is an excellent tool, especially when paired with your phone's auto-answer.",train
+1059,movies,negative,"Otherwise, don't even waste your time on this.",train
+1060,movies,positive,All of the main players are mesmerising.,train
+1061,products,negative,This company charge me a restocking fee and still not given me my refund back.,train
+1062,products,negative,It defeats the purpose of a bluetooth headset.,holdout
+1063,movies,positive,Not too screamy not to masculine but just right.,holdout
+1064,restaurants,negative,- They never brought a salad we asked for.,train
+1065,restaurants,negative,Coming here is like experiencing an underwhelming relationship where both parties can't wait for the other person to ask to break up.,holdout
+1066,products,negative,This pair of headphones is the worst that I have ever had sound-wise.,holdout
+1067,movies,negative,If you check the director's filmography on this site you will see why this film didn't have a chance.,train
+1068,products,negative,The nokia CA-42 USB cable did not work with my phone.,holdout
+1069,products,negative,1. long lasting battery (you don't have to recharge it as frequentyly as some of the flip phones)2.,train
+1070,restaurants,negative,I'll take my business dinner dollars elsewhere.,train
+1071,restaurants,negative,"Will never, ever go back.",train
+1072,restaurants,negative,I got food poisoning here at the buffet.,train
+1073,movies,negative,"How this piece of trash was ever released is beyond me: the acting, the story, the characters, the supposedly special effects, etc...it's ALL wrong.",holdout
+1074,movies,negative,"Overall, this movie was cheap trash.",holdout
+1075,restaurants,negative,"Then our food came out, disappointment ensued.",train
+1076,restaurants,positive,"If you want healthy authentic or ethic food, try this place.",holdout
+1077,products,negative,I'm really disappointed all I have now is a charger that doesn't work.,train
+1078,movies,positive,An AMAZING finale to possibly the BEST trilogy of all time!,train
+1079,restaurants,negative,Your staff spends more time talking to themselves than me.,train
+1080,restaurants,positive,"In the summer, you can dine in a charming outdoor patio - so very delightful.",holdout
+1081,movies,positive,It looked like a wonderful story.,holdout
+1082,restaurants,positive,I didn't know pulled pork could be soooo delicious.,train
+1083,products,negative,This is a VERY average phone with bad battery life that operates on a weak network.,holdout
+1084,restaurants,positive,I hope this place sticks around.,train
+1085,movies,negative,Very little music or anything to speak of.,train
+1086,products,positive,"The bose noise cancelling is amazing, which is very important for a NYC commuter.",holdout
+1087,products,positive,"All in all, I'm quite satisfied with this purchase.",train
+1088,restaurants,positive,The lighting is just dark enough to set the mood.,train
+1089,restaurants,negative,Not a single employee came out to see if we were OK or even needed a water refill once they finally served us our food.,train
+1090,products,positive,This device is great in several situations:1.),train
+1091,movies,negative,Didn't laugh or even smile once.,train
+1092,movies,positive,I'd advise anyone to go and see it.,train
+1093,restaurants,negative,"I had high hopes for this place since the burgers are cooked over a charcoal grill, but unfortunately the taste fell flat, way flat.",holdout
+1094,movies,positive,It is not just a cult... it is a cult CLASSIC.,holdout
+1095,restaurants,positive,By far the BEST cheesecurds we have ever had!,holdout
+1096,restaurants,negative,first time there and might just be the last.,train
+1097,movies,positive,"The ending is so, SO perfect... you'll shed a tear.",train
+1098,restaurants,negative,After all the rave reviews I couldn't wait to eat here......what a disappointment!,train
+1099,products,positive,Very happy with this product.,holdout
+1100,products,positive,This item is fantastic and works perfectly!,train
+1101,restaurants,positive,They had a toro tartare with a cavier that was extraordinary and I liked the thinly sliced wagyu with white truffle.,train
+1102,restaurants,negative,I was VERY disappointed!!,holdout
+1103,restaurants,negative,"At least 40min passed in between us ordering and the food arriving, and it wasn't that busy.",train
+1104,restaurants,positive,Once you get inside you'll be impressed with the place.,train
+1105,movies,negative,One of the worst shows of all time.,train
+1106,products,negative,"I might have gotten a defect, but I would not risk buying it again because of the built quality alone.",train
+1107,movies,negative,"Even if you love bad movies, do not watch this movie.",train
+1108,restaurants,positive,"The service was great, even the manager came and helped with our table.",train
+1109,restaurants,negative,This place is horrible and way overpriced.,train
+1110,restaurants,negative,But now I was completely grossed out.,holdout
+1111,products,negative,It's not what it says it is.,train
+1112,movies,positive,"Predictable, but not a bad watch.",train
+1113,products,positive,I even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!,holdout
+1114,movies,positive,"Still, it was the SETS that got a big ""10"" on my ""oy-vey"" scale.",train
+1115,movies,negative,"The plot, such as it is, is so derivative and predictable that the ending is like a mercy killing.",train
+1116,restaurants,negative,The desserts were a bit strange.,train
+1117,restaurants,positive,The yellowtail carpaccio was melt in your mouth fresh.,train
+1118,restaurants,negative,I consider this theft.,train
+1119,movies,negative,"Unfortunately, this is a bad movie that is just plain bad.",train
+1120,products,negative,The phone gets EXTREMELY HOT!,train
+1121,movies,negative,One of the most disappointing aspects is the lack of notable gore.,holdout
+1122,products,positive,This case seems well made.,holdout
+1123,products,negative,"Unfortunately it will not recharge my iPhone 4s, despite connecting it from multiple power sources (iMac, external battery, wall outlet, etc).",train
+1124,restaurants,positive,"Loved it...friendly servers, great food, wonderful and imaginative menu.",holdout
+1125,movies,negative,"Every element of this story was so over the top, excessively phony and contrived that it was painful to sit through.",train
+1126,products,negative,i would advise to not purchase this item it never worked very well.,holdout
+1127,products,positive,I was amazed at the quick arrival of the two original lg cell phone batteries and and at a fraction of the price.,train
+1128,products,positive,I received it quickly and it works great!!,train
+1129,movies,negative,) Don't waste your time.,holdout
+1130,products,negative,Disappointment.. I hate anything that goes in my ear.,holdout
+1131,products,negative,"Performed awful -- muffled, tinny incoming sound and severe echo for those on the other end of the call.",train
+1132,products,positive,great...no problems at all!.,holdout
+1133,products,positive,You'll love how thin it is.,train
+1134,restaurants,positive,"If you're not familiar, check it out.",train
+1135,products,negative,"Verizon tech support walked my through a few procedures, none of which worked and I ended up having to do a hard re-set, wiping out all my data.",train
+1136,movies,negative,Which is precisely why I am giving it such a bad review!,train
+1137,products,positive,This is definitely a must have if your state does not allow cell phone usage while driving.,train
+1138,restaurants,positive,"I was proven dead wrong by this sushi bar, not only because the quality is great, but the service is fast and the food, impeccable.",holdout
+1139,restaurants,negative,The selection of food was not the best.,train
+1140,products,positive,I exchanged the sony ericson z500a for this and I'm pretty happy with that decision.,train
+1141,movies,negative,In short - this was a monumental waste of time and energy and I would not recommend anyone to EVER see this film.,train
+1142,restaurants,negative,"For about 10 minutes, we we're waiting for her salad when we realized that it wasn't coming any time soon.",train
+1143,products,positive,"This is a good battery, and it got here really fast.",holdout
+1144,movies,positive,They could be used as exemplars for any set designer.,holdout
+1145,restaurants,negative,The potatoes were like rubber and you could tell they had been made up ahead of time being kept under a warmer.,holdout
+1146,restaurants,positive,Im in AZ all the time and now have my new spot.,holdout
+1147,movies,negative,The football scenes at the end were perplexing.,train
+1148,products,positive,The reception is excellent!,train
+1149,products,negative,The holster that arrived did not match the photo in the ad.,train
+1150,restaurants,positive,Cooked to perfection and the service was impeccable.,train
+1151,restaurants,negative,Horrible - don't waste your time and money.,holdout
+1152,movies,negative,His losing his marbles so early in the proceedings is totally implausible and unconvincing.,train
+1153,restaurants,positive,I believe that this place is a great stop for those with a huge belly and hankering for sushi.,holdout
+1154,restaurants,positive,We were promptly greeted and seated.,train
+1155,products,positive,All the other cases I've tried normally fall apart after a few months but this one seems to be in for the long haul.,holdout
+1156,movies,positive,The last 15 minutes of movie are also not bad as well.,train
+1157,movies,positive,The camera really likes her in this movie.,train
+1158,restaurants,positive,I liked the patio and the service was outstanding.,holdout
+1159,products,positive,These headphones were a great find - and I think they are perhaps the best purchase I've made in the last several years - seriously.,train
+1160,restaurants,positive,The sweet potato fries were very good and seasoned well.,train
+1161,products,positive,Comfort for our whole family.,holdout
+1162,restaurants,negative,There is nothing privileged about working/eating there.,train
+1163,movies,positive,It even has its sweet moments.,train
+1164,products,positive,This phone is very fast with sending any kind of messages and web browsing is significantly faster than previous phones i have used.,train
+1165,movies,positive,This is definitely one of the better documentaries I have seen looking at family relationships and marriage.,train
+1166,movies,negative,Everything about it is just bad.,holdout
+1167,restaurants,positive,"Prices are very reasonable, flavors are spot on, the sauce is home made, and the slaw is not drenched in mayo.",holdout
+1168,restaurants,negative,Would not recommend to others.,holdout
+1169,products,negative,They refuse to refund or replace.,train
+1170,restaurants,negative,Why are these sad little vegetables so overcooked?,train
+1171,movies,negative,"One of the most boring,pointless movies I have ever seen.",train
+1172,movies,positive,Think of the film being like a dream.,train
+1173,restaurants,positive,We enjoy their pizza and brunch.,train
+1174,products,positive,"I have to use the smallest earpieces provided, but it stays on pretty well.",train
+1175,restaurants,negative,Highly unprofessional and rude to a loyal patron!,train
+1176,movies,negative,"It was too predictable, even for a chick flick.",train
+1177,products,negative,The only thing that I think could improve is the sound leaks out from the headset.,holdout
+1178,products,negative,THAT one didn't work either.,train
+1179,restaurants,negative,"Third, the cheese on my friend's burger was cold.",train
+1180,restaurants,positive,These were so good we ordered them twice.,train
+1181,movies,negative,"Unfortunately, any virtue in this film's production work was lost on a regrettable script.",train
+1182,restaurants,positive,We loved the biscuits!!!,train
+1183,restaurants,negative,The cashew cream sauce was bland and the vegetables were undercooked.,train
+1184,restaurants,positive,"The food was delicious, our bartender was attentive and personable AND we got a great deal!",train
+1185,movies,negative,"Hackneyed writing, certainly, but made even worse by the bad directing.",train
+1186,products,positive,It feels more comfortable than most headsets because I wear glasses and that gets in the way sometimes.,train
+1187,movies,negative,The best example of how dumb the writing is when it's established that you can turn the zombie-students back into humans by removing a necklace containing a piece of the meteorite.,train
+1188,restaurants,negative,"A greasy, unhealthy meal.",holdout
+1189,products,positive,It fits so securely that the ear hook does not even need to be used and the sound is better directed through your ear canal.,train
+1190,products,negative,I plugged it in only to find out not a darn thing worked.,train
+1191,restaurants,positive,I had a pretty satifying experience.,train
+1192,movies,negative,"I'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.",train
+1193,products,positive,"Nice quality build, unlike some cheap s*** out there.",train
+1194,restaurants,positive,I love that they put their food in nice plastic containers as opposed to cramming it in little paper takeout boxes.,train
+1195,restaurants,negative,Which are small and not worth the price.,train
+1196,movies,positive,"The film's dialogue is natural, real to life.",train
+1197,products,positive,The shipping time was also very quick!,train
+1198,restaurants,negative,Maybe if they weren't cold they would have been somewhat edible.,holdout
+1199,restaurants,positive,The fries were great too.,holdout
+1200,restaurants,positive,"Come hungry, leave happy and stuffed!",train
+1201,movies,positive,"I really hope the team behind this movie makes more movies, and that they will continue to do so in their own, some kinda weird style.",train
+1202,movies,positive,"Plus, it was well-paced and suited its relatively short run time.",holdout
+1203,products,positive,The eargels channel the sound directly into your ear and seem to increase the sound volume and clarity.,train
+1204,products,positive,It has kept up very well.,train
+1205,products,positive,You won't regret it!,train
+1206,restaurants,positive,the staff is friendly and the joint is always clean.,train
+1207,movies,negative,The story itself is just predictable and lazy.,holdout
+1208,products,positive,"I had ordered a motorola data cable, got a very well finished and working product.",holdout
+1209,products,negative,The plastic breaks really easy on this clip.,train
+1210,products,negative,The camera on the phone may be used as a dustpan when indoors... I'd rather be using a disposable then this.,holdout
+1211,restaurants,positive,"Our server was fantastic and when he found out the wife loves roasted garlic and bone marrow, he added extra to our meal and another marrow to go!",train
+1212,movies,negative,But what really made it unwatchable was the direction.,train
+1213,restaurants,negative,"To my disbelief, each dish qualified as the worst version of these foods I have ever tasted.",train
+1214,movies,positive,"Despite the pans of reviewers, I liked this movie.",train
+1215,restaurants,negative,"The ripped banana was not only ripped, but petrified and tasteless.",train
+1216,products,negative,"The charger arrived within the promised timeframe, but it did not work.",train
+1217,restaurants,negative,Food was really boring.,train
+1218,movies,negative,Graphics is far from the best part of the game.,train
+1219,products,positive,"every thing on phone work perfectly, she like it.",train
+1220,movies,negative,About ten minutes into this film I started having second thoughts.,train
+1221,restaurants,positive,"Very good food, great atmosphere.1",train
+1222,movies,positive,I believe the screenwriter did a good job of tying up the loose ends.,train
+1223,movies,positive,Enough can not be said of the remarkable animation in this film.,train
+1224,movies,positive,"But it is entertaining, nonetheless.",holdout
+1225,movies,positive,"There are massive levels, massive unlockable characters... it's just a massive game.",train
+1226,products,negative,AFTER ARGUING WITH VERIZON REGARDING THE DROPPED CALLS WE RETURNED THE PHONES AFTER TWO DAYS.,train
+1227,movies,negative,"This movie is so mind-bendingly awful, it couldn't have even been created.",train
+1228,restaurants,positive,"I don't have very many words to say about this place, but it does everything pretty well.",holdout
+1229,movies,positive,"The opening sequence of this gem is a classic, and the cat n mouse games that follow are a delight to watch.",holdout
+1230,products,positive,We would recommend these to others.,holdout
+1231,restaurants,positive,"The first time I ever came here I had an amazing experience, I still tell people how awesome the duck was.",train
+1232,restaurants,negative,"not even a ""hello, we will be right with you.""",train
+1233,movies,negative,"It crackles with an unpredictable, youthful energy - but honestly, i found it hard to follow and concentrate on it meanders so badly.",holdout
+1234,restaurants,negative,Not good for the money.,train
+1235,products,positive,Its the best headset I have used.,holdout
+1236,products,positive,The pairing of the two devices was so easy it barely took a couple minutes before I started making calls with the voice dialing feature.,train
+1237,movies,negative,The kids are annoying.,train
+1238,restaurants,negative,"The ambiance here did not feel like a buffet setting, but more of a douchey indoor garden for tea and biscuits.",train
+1239,products,negative,Case was more or less an extra that I originally put on but later discarded because it scratched my ear.,train
+1240,products,positive,I had to go to a store and bought a new NOKIA phone which is working great.,train
+1241,products,negative,"It's so stupid to have to keep buying new chargers, car chargers, cradles, headphones and car kits every time a new phone comes out.",train
+1242,restaurants,positive,I can assure you that you won't be disappointed.,train
+1243,restaurants,positive,This is one of the better buffets that I have been to.,train
+1244,movies,negative,The film lacks any real scares or tension & some of the medical terminology used throughout is a bit iffy to say the least & I say that as an insulin dependant diabetic myself.,train
+1245,products,negative,The construction of the headsets is poor.,train
+1246,movies,positive,"It's the one movie that never ceases to interest me, simply because it keeps me alert, as I try to attempt to decipher it's meanings.",train
+1247,products,negative,I checked everywhere and there is no feature for it which is really disappointing.,train
+1248,restaurants,negative,The plantains were the worst I've ever tasted.,train
+1249,movies,negative,"I could not understand, what kind of idiot would produce this mess in the first place not to mention several season.",train
+1250,products,negative,the charger worked for about a week and then completely stopped charging my phone.,train
+1251,movies,negative,There were several moments in the movie that just didn't need to be there and were excruciatingly slow moving.,train
+1252,products,negative,"Product is useless, since it does not have enough charging current to charge the 2 cellphones I was planning to use it with.",train
+1253,products,positive,"Excellent product, I am very satisfied with the purchase.",train
+1254,movies,negative,I saw this movie and I thought this is a stupid movie.,train
+1255,restaurants,positive,I had a seriously solid breakfast here.,train
+1256,restaurants,negative,We also ordered the spinach and avocado salad; the ingredients were sad and the dressing literally had zero taste.,train
+1257,restaurants,negative,The last 3 times I had lunch here has been bad.,train
+1258,movies,positive,"She is as lovely as usual, this cutie!",train
+1259,products,positive,I ended up sliding it on the edge of my pants or back pockets instead.,train
+1260,restaurants,positive,Some may say this buffet is pricey but I think you get what you pay for and this place you are getting quite a lot!,holdout
+1261,restaurants,positive,"We had fantastic service, and were pleased by the atmosphere.",train
+1262,restaurants,positive,"You get incredibly fresh fish, prepared with care.",train
+1263,restaurants,negative,Kind of hard to mess up a steak but they did.,train
+1264,restaurants,positive,"- Really, really good rice, all the time.",train
+1265,restaurants,negative,The service was poor and thats being nice.,train
+1266,products,positive,Nice docking station for home or work.,holdout
+1267,restaurants,negative,After I pulled up my car I waited for another 15 minutes before being acknowledged.,train
+1268,products,negative,I purcashed this for the car charger and it does not work.,train
+1269,restaurants,negative,"When my order arrived, one of the gyros was missing.",train
+1270,products,negative,poor quality and service.,holdout
+1271,restaurants,negative,If you are reading this please don't go there.,holdout
+1272,products,negative,you could only take 2 videos at a time and the quality was very poor.,train
+1273,restaurants,positive,There was a warm feeling with the service and I felt like their guest for a special treat.,holdout
+1274,products,negative,"The real killer is the volume, and of course it breaking.",train
+1275,products,positive,"Works great, when my cat attacked the phone he scratched the protective strip instead of destroying the screen.",train
+1276,products,positive,This frog phone charm is adorable and very eye catching.,train
+1277,restaurants,positive,The waitress and manager are so friendly.,train
+1278,products,positive,Phone is sturdy as all nokia bar phones are.,holdout
+1279,products,positive,I am glad I purchased it.,train
+1280,movies,positive,I sat riveted to the TV screen.,train
+1281,restaurants,negative,The one down note is the ventilation could use some upgrading.,train
+1282,movies,positive,It's a feel-good film and that's how I felt when I came out of the cinema!,train
+1283,movies,negative,Then the film just dropped the ball.,train
+1284,movies,positive,There are some generally great things in it.,train
+1285,movies,negative,NOBODY identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).,holdout
+1286,restaurants,negative,The chicken wings contained the driest chicken meat I have ever eaten.,train
+1287,movies,negative,"Often the dialogue doesn't really follow from one line to another, or fit the surroundings.",train
+1288,movies,positive,"So for our enjoyment we get to see them run around, play games, and be dangerous.",train
+1289,restaurants,positive,I loved the bacon wrapped dates.,train
+1290,movies,negative,Avoid this film at all costs.,train
+1291,products,positive,"I really recommend this faceplates since it looks very nice, elegant and cool.",holdout
+1292,products,negative,The one big drawback of the MP3 player is that the buttons on the phone's front cover that let you pause and skip songs lock out after a few seconds.,train
+1293,movies,positive,"It's a sad movie, but very good.",train
+1294,restaurants,positive,(The bathroom is just next door and very nice.),train
+1295,products,negative,They do not care about the consumer one bit.,train
+1296,movies,positive,"All things considered, a job very well done.",train
+1297,movies,positive,10 out of 10 for both the movie and trilogy.,train
+1298,movies,negative,But other than that the movie seemed to drag and the heroes didn't really work for their freedom.,train
+1299,products,negative,I've also had problems with the phone reading the memory card in which I always turn it on and then off again.,train
+1300,restaurants,positive,We are so glad we found this place.,train
+1301,movies,positive,It is a really good show to watch.,train
+1302,products,positive,"very good product, well made.",train
+1303,restaurants,negative,Probably not in a hurry to go back.,train
+1304,movies,negative,"It is an hour and half waste of time, following a bunch of very pretty high schoolers whine and cry about life.",train
+1305,restaurants,negative,"Unfortunately, it only set us up for disapppointment with our entrees.",train
+1306,restaurants,positive,"The salad had just the right amount of sauce to not over power the scallop, which was perfectly cooked.",train
+1307,restaurants,positive,Service is perfect and the family atmosphere is nice to see.,train
+1308,movies,positive,This is an excellent film.,holdout
+1309,movies,negative,The only place good for this film is in the garbage.,train
+1310,products,negative,I bought it for my mother and she had a problem with the battery.,train
+1311,products,positive,"The look of it is very sharp and the screen is nice and clear, with great graphics.",train
+1312,products,positive,"Fits comfortably, came with three sizes of earbud tips.",train
+1313,movies,negative,And don't even get me started on the jerky camerawork.,train
+1314,restaurants,negative,"What did bother me, was the slow service.",train
+1315,restaurants,negative,And the beans and rice were mediocre at best.,train
+1316,products,negative,It doesn't make you look cool.,holdout
+1317,products,positive,Battery charge-life is quite long.,train
+1318,movies,negative,This film has no redeeming features.,train
+1319,movies,positive,"Easily, none other cartoon made me laugh in a tender way (before getting into dark sitcoms oriented for teenagers).",train
+1320,restaurants,positive,My boyfriend and i sat at the bar and had a completely delightful experience.,train
+1321,movies,positive,A very charming film with wonderful sentiment and heart.,holdout
+1322,products,negative,Problem is that the ear loops are made of weak material and break easily.,train
+1323,movies,negative,Now imagine that every single one of those decisions was made wrong.,train
+1324,movies,negative,I literally vomited while watching this film.,train
+1325,products,negative,"Perhaps my phone is defective, but people cannot hear me when I use this.",train
+1326,restaurants,negative,I think this restaurant suffers from not trying hard enough.,holdout
+1327,products,positive,It fits my ear well and is comfortable on.,train
+1328,products,negative,Internet is excrutiatingly slow.,holdout
+1329,movies,positive,"The soundtrack wasn't terrible, either.",holdout
+1330,movies,positive,I'll give this film 10 out of 10!,holdout
+1331,products,negative,"The calls drop, the phone comes on and off at will, the screen goes black and the worst of all it stops ringing intermittently.",train
+1332,restaurants,negative,"On three different occasions I asked for well done or medium well, and all three times I got the bloodiest piece of meat on my plate.",train
+1333,products,positive,Great for the jawbone.,train
+1334,movies,positive,"This movie was kind of long in length, but I enjoyed every minute of it.",holdout
+1335,movies,positive,"This movie creates its own universe, and is fascinating in every way.",train
+1336,movies,negative,None of them are engaging or exciting.,train
+1337,products,positive,Great for using with your home stereo.,train
+1338,restaurants,negative,The buffet is small and all the food they offered was BLAND.,train
+1339,movies,positive,"Not much dialogue, not much music, the whole film was shot as elaborately and aesthetically like a sculpture.",train
+1340,restaurants,negative,"By this point, my friends and I had basically figured out this place was a joke and didn't mind making it publicly and loudly known.",train
+1341,products,negative,the phone was unusable and was not new.,holdout
+1342,restaurants,positive,What a great double cheeseburger!,train
+1343,restaurants,positive,"Nice, spicy and tender.",train
+1344,restaurants,positive,All I have to say is the food was amazing!!!,train
+1345,restaurants,positive,The food is very good for your typical bar food.,train
+1346,movies,negative,Lot of holes in the plot: there's nothing about how he became the emperor; nothing about where he spend 20 years between his childhood and mature age.,train
+1347,movies,negative,You could drive a semi truck into these holes!,holdout
+1348,movies,negative,The awful dialogue and hopeless overacting by everyone who gets shot top off a real waste of space and time.,train
+1349,restaurants,positive,the potatoes were great and so was the biscuit.,holdout
+1350,movies,negative,I don't think there are any redeeming qualities in this remake.,train
+1351,products,negative,if you simply want a small flip phone -- look elsewhere as the extra bells & whistles are mediocre.,train
+1352,restaurants,positive,"Our waiter was very attentive, friendly, and informative.",holdout
+1353,products,negative,After receiving and using the product for just 2 days it broke.,holdout
+1354,products,positive,I highly recommend this modest priced cellular phone.,holdout
+1355,movies,positive,This is one of the best movies out there that shows such strong sibling bond for each other.,train
+1356,movies,negative,"Beware: this is not a trashy cult movie, this is trash -period!",holdout
+1357,restaurants,negative,say bye bye to your tip lady!,holdout
+1358,movies,negative,"It isn't even an achievement as a ""so-bad-it's-good"" or ""so-bad-it's-memorable"" movie.",train
+1359,movies,negative,but the movie makes a lot of serious mistakes.,holdout
+1360,movies,positive,"Buy it, play it, enjoy it, love it.",holdout
+1361,restaurants,positive,"Very convenient, since we were staying at the MGM!",holdout
+1362,products,positive,Great for iPODs too.,train
+1363,restaurants,negative,I vomited in the bathroom mid lunch.,holdout
+1364,movies,positive,And those baby owls were adorable.,train
+1365,products,positive,I great reception all the time.,train
+1366,movies,negative,"The new characters weren't all that memorable, and I found myself forgetting who was who.",holdout
+1367,movies,positive,This is just a great movie.,holdout
+1368,movies,positive,It's still wild stuff though and is highly recommended to fans of giallo cinema.,train
+1369,restaurants,positive,I can't wait to go back.,holdout
+1370,products,positive,And the sound quality is great.,train
+1371,movies,negative,If it was to turn my good day feeling into a night of disturbing memories than I guess he succeeded.,train
+1372,restaurants,positive,The vanilla ice cream was creamy and smooth while the profiterole (choux) pastry was fresh enough.,train
+1373,movies,negative,"Unfortunately, inexperience of direction meant that scene after scene passed with little in the way of dramatic tension or conflict.",train
+1374,restaurants,negative,"Frozen pucks of disgust, with some of the worst people behind the register.",holdout
+1375,restaurants,positive,"The only good thing was our waiter, he was very helpful and kept the bloddy mary's coming.",train
+1376,products,positive,The sound quality is good and functionality is awesome.,train
+1377,restaurants,positive,"The food is delicious and just spicy enough, so be sure to ask for spicier if you prefer it that way.",train
+1378,movies,negative,The directing seems too pretentious.,train
+1379,movies,negative,There was NOTHING believable about it at all.,train
+1380,products,positive,"i'm glad i found this product on amazon it is hard to find, it wasn't high priced.",train
+1381,restaurants,positive,We ordered the duck rare and it was pink and tender on the inside with a nice char on the outside.,holdout
+1382,restaurants,positive,"We thought you'd have to venture further away to get good sushi, but this place really hit the spot that night.",train
+1383,restaurants,positive,you can watch them preparing the delicious food!),holdout
+1384,restaurants,negative,It was pretty gross!,holdout
+1385,movies,negative,Generally; it just lacked imagination.,train
+1386,restaurants,positive,"Overall, I like this place a lot.",train
+1387,movies,positive,I have recommended it to friends.,train
+1388,restaurants,negative,My husband and I ate lunch here and were very disappointed with the food and service.,train
+1389,movies,positive,Overall I rate this movie a 10 out of a 1-10 scale.,train
+1390,products,negative,I found this product to be waaay too big.,holdout
+1391,restaurants,positive,"The decor is nice, and the piano music soundtrack is pleasant.",train
+1392,restaurants,positive,He deserves 5 stars.,holdout
+1393,restaurants,negative,"On the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",train
+1394,restaurants,positive,I had the opportunity today to sample your amazing pizzas!,train
+1395,products,positive,This is a great product..... sure beats using your fingers!.,train
+1396,products,positive,"I love the camera, it's really pretty good quality.",train
+1397,products,negative,And none of the tones is acceptable.,train
+1398,products,positive,"Otherwise, easy to install and use, clear sound.",holdout
+1399,products,positive,lightweight and works well.,holdout
+1400,movies,negative,"The acting was bad, the dialogs were extremely shallow and insincere.",train
+1401,products,positive,Just reading on the specs alone makes you say WOW.,holdout
+1402,restaurants,negative,"For service, I give them no stars.",train
+1403,movies,negative,"If you see it, you should probably just leave it on the shelf.",train
+1404,restaurants,negative,I found a six inch long piece of wire in my salsa.,holdout
+1405,products,negative,The case is a flimsy piece of plastic and has no front or side protection whatsoever.,train
+1406,movies,positive,"The film succeeds despite, or perhaps because of, an obviously meagre budget.",train
+1407,products,negative,"Looks good in the picture, but this case was a huge disappointment!!",train
+1408,restaurants,negative,This place deserves one star and 90% has to do with the food.,train
+1409,restaurants,positive,This was my first time and I can't wait until the next.,train
+1410,movies,negative,The plot has more holes than a pair of fishnet stockings and the direction and editing is astonishingly ham fisted.,train
+1411,movies,positive,I just saw this film and I recommend it.,holdout
+1412,products,negative,"The biggest complaint I have is, the battery drains superfast.",train
+1413,products,negative,I could not recommend these more.,train
+1414,movies,negative,The acting is beyond abysmal.,train
+1415,restaurants,negative,Ordered burger rare came in we'll done.,train
+1416,restaurants,negative,"Now the burgers aren't as good, the pizza which used to be amazing is doughy and flavorless.",train
+1417,restaurants,positive,The grilled chicken was so tender and yellow from the saffron seasoning.,train
+1418,products,positive,This product is great... it makes working a lot easier I can go to the copier while waiting on hold for something.,holdout
+1419,restaurants,negative,The tables outside are also dirty a lot of the time and the workers are not always friendly and helpful with the menu.,train
+1420,restaurants,positive,The food came out at a good pace.,train
+1421,movies,negative,It is indescribably the most annoying and idiotic show I have ever seen.,train
+1422,movies,negative,"Trouble is, the writing and directing make it impossible to establish those things that make a movie watchable, like character, story, theme and so on.",holdout
+1423,movies,positive,This movie is well-balanced with comedy and drama and I thoroughly enjoyed myself.,holdout
+1424,restaurants,negative,We ordered some old classics and some new dishes after going there a few times and were sorely disappointed with everything.,holdout
+1425,products,positive,I wear it everyday and it holds up very well.,holdout
+1426,restaurants,positive,"One nice thing was that they added gratuity on the bill since our party was larger than 6 or 8, and they didn't expect more tip than that.",train
+1427,movies,negative,"A truly, truly bad film.",train
+1428,movies,negative,It is zillion times away from reality.,holdout
+1429,products,negative,That company is a joke.,holdout
+1430,products,negative,the only VERY DISAPPOINTING thing was there was NO SPEAKERPHONE!!!!,train
+1431,movies,negative,This scene is very strong and unpleasant.,holdout
+1432,products,negative,Its not user friendly.,train
+1433,movies,negative,I thought it was bad.,train
+1434,products,negative,If the two were seperated by a mere 5+ ft I started to notice excessive static and garbled sound from the headset.,holdout
+1435,restaurants,negative,I'm not eating here!,train
+1436,movies,negative,And generally the lines and plot is weaker than the average episode.,train
+1437,products,positive,Voice recognition is tremendous!,train
+1438,movies,positive,There still are good actors around!,train
+1439,movies,negative,I hate writing bad reviews about films - especially those in which I really like the star - but this film is so bad I don't believe for one second that anyone could have been proud of it.,holdout
+1440,movies,negative,It was a very superficial movie and it gave me the feeling that I was watching play rather than a film.,train
+1441,products,positive,Nice headset priced right.,holdout
+1442,products,negative,It clicks into place in a way that makes you wonder how long that mechanism would last.,train
+1443,restaurants,negative,"Anyway, I do not think i will go back there.",train
+1444,movies,positive,It's one of the movies I need to see whenever it comes on TV...never mind the fact that I already have it memorized!,train
+1445,movies,positive,"If there was ever a movie that needed word-of-mouth to promote, this is it.",train
+1446,restaurants,positive,The price is reasonable and the service is great.,train
+1447,restaurants,negative,very slow at seating even with reservation.,train
+1448,restaurants,positive,I promise they won't disappoint.,train
+1449,restaurants,negative,I would not recommend this place.,train
+1450,movies,positive,The kids are very cool too.,train
+1451,restaurants,positive,We were sat right on time and our server from the get go was FANTASTIC!,holdout
+1452,movies,positive,His on screen presence shined thought even though there were other senior actors on the screen with him.,train
+1453,products,negative,Who in their right mind is gonna buy this battery?.,train
+1454,products,positive,Excellent product for the price.,holdout
+1455,products,positive,I got it because it was so small and adorable.,train
+1456,movies,negative,Hence the whole story lacks a certain energy.,train
+1457,restaurants,negative,The bus boy on the other hand was so rude.,train
+1458,products,negative,"For a product that costs as much as this one does, I expect it to work far better and with greater ease than this thing does.",train
+1459,restaurants,positive,Everything was fresh and delicious!,holdout
+1460,movies,negative,I don't think I've ever gone to a movie and disliked it as much.,train
+1461,restaurants,positive,"The atmosphere is modern and hip, while maintaining a touch of coziness.",holdout
+1462,restaurants,positive,"Everyone is very attentive, providing excellent customer service.",train
+1463,movies,positive,"He is an amazing film artist, one of the most important whoever lived.",train
+1464,restaurants,negative,"No, I'm going to eat the potato that I found some strangers hair in it.",holdout
+1465,restaurants,negative,"It was extremely ""crumby"" and pretty tasteless.",train
+1466,movies,negative,"The scenes with the ""oh-so-mature"" neighbour-girl are a misplace.",holdout
+1467,products,positive,My phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand.,train
+1468,products,positive,The phone is sturdy and waterproof.,train
+1469,movies,positive,"However, after finally watching this film, I realized that not only had I had a closed mind to the brilliance it depicts, I also found myself watching it over and over again.",train
+1470,restaurants,positive,"The dining space is tiny, but elegantly decorated and comfortable.",holdout
+1471,restaurants,negative,-Drinks took close to 30 minutes to come out at one point.,holdout
+1472,restaurants,negative,I paid the bill but did not tip because I felt the server did a terrible job.,train
+1473,restaurants,positive,Have been going since 2007 and every meal has been awesome!!,train
+1474,restaurants,negative,After the disappointing dinner we went elsewhere for dessert.,holdout
+1475,movies,negative,"1 hour 54 minutes of sheer tedium, melodrama and horrible acting, a mess of a script, and a sinking feeling of GOOD LORD, WHAT WERE THEY THINKING?",train
+1476,movies,negative,What this film lacks is a convincing script.,train
+1477,products,negative,I am going to have to be the first to negatively review this product.,holdout
+1478,movies,negative,The flat reenactments don't hold your attention because they are emotionally adrift and stagy.,holdout
+1479,products,positive,Only had this a month but it's worked flawlessly so far.,train
+1480,restaurants,positive,This wonderful experience made this place a must-stop whenever we are in town again.,holdout
+1481,products,negative,"My phone sounded OK ( not great - OK), but my wife's phone was almost totally unintelligible, she couldn't understand a word being said on it.",train
+1482,restaurants,negative,I probably won't be coming back here.,holdout
+1483,movies,negative,An hour and a half I wish I could bring back.,train
+1484,restaurants,positive,Always a pleasure dealing with him.,train
+1485,restaurants,positive,The cashier was friendly and even brought the food out to me.,train
+1486,restaurants,positive,Everything on the menu is terrific and we were also thrilled that they made amazing accommodations for our vegetarian daughter.,train
+1487,products,negative,Very much disappointed with this company.,train
+1488,restaurants,positive,Their daily specials are always a hit with my group.,holdout
+1489,restaurants,negative,the spaghetti is nothing special whatsoever.,train
+1490,products,negative,I was not happy with this item.,holdout
+1491,restaurants,positive,The food was excellent and service was very good.,train
+1492,restaurants,positive,I did not expect this to be so good!,train
+1493,movies,positive,The art style has the appearance of crayon/pencil drawings and is wonderfully colorful and fanciful.,train
+1494,restaurants,negative,Never again will I be dining at this place!,train
+1495,restaurants,positive,This place is two thumbs up....way up.,train
+1496,products,negative,"I still maintain that monkeys shouldn't make headphones, we just obviously don't share enough DNA to copy the design over to humans.",train
+1497,products,negative,This phone tries very hard to do everything but fails at it's very ability to be a phone.,train
+1498,movies,negative,This was a flick doomed from its conception.,train
+1499,products,positive,"This item is great, installed it, let it charged up overnite and it has been working good every since with no problems",holdout
+1500,movies,positive,"Call me a nut, but I think this is one of the best movies ever.",holdout
+1501,restaurants,positive,As always the evening was wonderful and the food delicious!,holdout
+1502,restaurants,negative,My girlfriend's veal was very bad.,holdout
+1503,movies,positive,I have to say that this film was excellently produced and tops the ratings as a typical sci fi film!,train
+1504,restaurants,negative,"Not much flavor to them, and very poorly constructed.",train
+1505,movies,positive,I would give this television series a 10 plus if i could.,holdout
+1506,restaurants,positive,A fantastic neighborhood gem !!!,train
+1507,movies,positive,The cast is always entertaining as usual.,train
+1508,restaurants,positive,"Try them in the airport to experience some tasty food and speedy, friendly service.",train
+1509,products,negative,"useless phone, simply deaf.",train
+1510,movies,negative,"The acting is terrible, and the writing is worse.",holdout
+1511,movies,negative,"The acting is like watching wooden puppets moving around and reading from a book, that's how bad it is.",train
+1512,restaurants,positive,"On a positive note, our server was very attentive and provided great service.",train
+1513,movies,positive,"I think the most wonderful parts (literally, full of ""wonder"") are the excerpts from his works.",holdout
+1514,restaurants,positive,"Anyway, this FS restaurant has a wonderful breakfast/lunch.",train
+1515,products,positive,Has been working great.,train
+1516,restaurants,negative,"I kept looking at the time and it had soon become 35 minutes, yet still no food.",train
+1517,products,positive,The delivery was on time.,train
+1518,products,negative,People couldnt hear me talk and I had to pull out the earphone and talk on the phone.,train
+1519,movies,negative,"Her lines seem to have been WRITTEN by a fifteen year old, though they are trying oh so, so hard to sound like how a fifteen year old would really, um, you know, well... talk.",train
+1520,products,positive,Battery life is also great!,train
+1521,products,positive,I wear glasses and it fits fine with them.,train
+1522,restaurants,positive,Talk about great customer service of course we will be back.,train
+1523,movies,positive,It was a long time that i didn't see a so charismatic actor on screen.,holdout
+1524,products,positive,Works like a charm; it work the same as the one I got with the phone.,holdout
+1525,movies,positive,The things that the four kids get themselves into is absolutely hilarious to watch.,train
+1526,movies,negative,There is a totally unnecessary train/roller coaster scene.,train
+1527,products,negative,Don't bother - go to the store.,train
+1528,movies,negative,This one just fails to create any real suspense.,holdout
+1529,restaurants,positive,And the chef was generous with his time (even came around twice so we can take pictures with him).,holdout
+1530,restaurants,positive,We'd definitely go back here again.,train
+1531,restaurants,positive,Waitress was good though!,train
+1532,products,negative,I've bought $5 wired headphones that sound better than these.,train
+1533,restaurants,negative,It was a pale color instead of nice and char and has NO flavor.,train
+1534,products,positive,"Best of all is the rotating feature, very helpful.",train
+1535,products,positive,I'm using it with an iriver SPINN (with case) and it fits fine.,train
+1536,products,negative,My only complaint is the standard sound volume is a little low even when turned up to 5(of 5),train
+1537,products,positive,I'm happy about this purchase- good quality and low price.,train
+1538,restaurants,negative,"It took over 30 min to get their milkshake, which was nothing more than chocolate milk.",train
+1539,movies,negative,"This movie is a pure disaster, the story is stupid and the editing is the worst I have seen, it confuses you incredibly.",train
+1540,movies,negative,Lots of holes in the script.,holdout
+1541,restaurants,positive,"At first glance it is a lovely bakery cafe - nice ambiance, clean, friendly staff.",train
+1542,movies,negative,I really don't see how anyone could enjoy this movie.,train
+1543,movies,negative,"However, here there was no decent acting, action or location work to balance things up.",train
+1544,movies,positive,And his subtle connections between the three films are awesome.,train
+1545,restaurants,negative,"When I opened the sandwich, I was impressed, but not in a good way.",holdout
+1546,products,negative,in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,train
+1547,restaurants,negative,"Sorry, I will not be getting food from here anytime soon :(",holdout
+1548,movies,positive,This film offers many delights and surprises.,train
+1549,movies,positive,It presents a idyllic yet serious portrayal of the ups and downs of the characters lives.,train
+1550,movies,positive,It has northern humour and positive about the community it represents.,train
+1551,restaurants,negative,"The fries were not hot, and neither was my burger.",holdout
+1552,movies,negative,"All in all, a great disappointment.",train
+1553,restaurants,negative,It was equally awful.,train
+1554,movies,negative,That's how I'd describe this painfully dreary time-waster of a film.,train
+1555,restaurants,negative,The management is rude.,train
+1556,products,negative,Don't make the same mistake I did.,train
+1557,products,positive,The battery is working well as a replacement for the original that came with the phone over 2 years ago.,train
+1558,movies,negative,But it wasn't anything at all just one big yawn...,holdout
+1559,restaurants,positive,It's a great place and I highly recommend it.,train
+1560,restaurants,positive,The flair bartenders are absolutely amazing!,train
+1561,movies,positive,I knew when I saw the film that more great things were to come from this gifted actor.,train
+1562,restaurants,negative,"If that bug never showed up I would have given a 4 for sure, but on the other side of the wall where this bug was climbing was the kitchen.",train
+1563,restaurants,negative,"There is really nothing for me at postinos, hope your experience is better",train
+1564,restaurants,positive,"The wontons were thin, not thick and chewy, almost melt in your mouth.",train
+1565,products,positive,Excellent dual-purpose headset.,holdout
+1566,restaurants,positive,Best fish I've ever had in my life!,train
+1567,restaurants,positive,"I LOVED their mussels cooked in this wine reduction, the duck was tender, and their potato dishes were delicious.",train
+1568,movies,negative,"Seriously, it's not worth wasting your, or your kid's time on.",train
+1569,restaurants,positive,You cant go wrong with any of the food here.,train
+1570,restaurants,negative,It wasn't busy at all and now we know why.,holdout
+1571,products,negative,Unfortunately it's easy to accidentally activate them with the gentle-touch buttons if you accidentally touch the phone to your face while listening.,train
+1572,movies,negative,There is simply no excuse for something this poorly done.,train
+1573,movies,positive,Every single character was hilarious and deserved to be called a lead.,train
+1574,products,negative,"This is a simple little phone to use, but the breakage is unacceptible.",train
+1575,products,negative,"stay away from this store, be careful.",train
+1576,products,negative,"If there is a wind, it is completely useless.",holdout
+1577,restaurants,negative,I will never go back to this place and will never ever recommended this place to anyone!,train
+1578,restaurants,negative,"In summary, this was a largely disappointing dining experience.",train
+1579,restaurants,negative,I give it 2 thumbs down,train
+1580,products,positive,Comfortable in my hand.,train
+1581,restaurants,positive,Now this dish was quite flavourful.,holdout
+1582,restaurants,positive,"I have been here several times in the past, and the experience has always been great.",train
+1583,restaurants,negative,The scallop dish is quite appalling for value as well.,train
+1584,products,positive,It was quite comfortable in the ear.,train
+1585,movies,negative,My rating: just 3 out of 10.,train
+1586,movies,positive,"Of course the footage from the 70s was grainy, but that only enhanced the film.",holdout
+1587,movies,positive,But I thought his acting was skilled.,train
+1588,restaurants,positive,The cocktails are all handmade and delicious.,train
+1589,restaurants,negative,"Also, I feel like the chips are bought, not made in house.",train
+1590,movies,positive,Nothing short of magnificent photography/cinematography in this film.,holdout
+1591,restaurants,negative,"The service was not up to par, either.",train
+1592,products,negative,"The camera, although rated at an impressive 1.3 megapixels, renders images that fall well below expectations of such a relatively high resolution.",holdout
+1593,movies,negative,The budget was evidently very limited.,holdout
+1594,products,negative,What a piece of junk.. I lose more calls on this phone.,holdout
+1595,restaurants,positive,Wow very spicy but delicious.,train
+1596,movies,positive,I liked this movie way too much.,train
+1597,movies,positive,It's a long time since I was so entertained by a movie.,holdout
+1598,movies,negative,& That movie was bad.,train
+1599,movies,negative,Why was this film made?,train
+1600,restaurants,negative,The turkey and roast beef were bland.,train
+1601,movies,positive,The transfers are very good.,train
+1602,products,negative,I have two more years left in this contract and I hate this phone.,holdout
+1603,movies,negative,"I don't understand how this garbage got on the shelves of the movie store, it's not even a real movie!",holdout
+1604,movies,negative,All the pretty pictures in the world cannot make up for a piece of work that is flawed at the core.,train
+1605,movies,negative,"I cannot believe that the actors agreed to do this ""film"".",train
+1606,products,negative,The speaker is of low quality so as making the ring tones sound very cheap.,train
+1607,movies,positive,Now you know why I gave it a 10+!,train
+1608,restaurants,negative,My sashimi was poor quality being soggy and tasteless.,holdout
+1609,movies,positive,"If you want a movie that's not gross but gives you some chills, this is a great choice.",train
+1610,products,negative,none of the new ones have ever quite worked properly.,train
+1611,products,positive,The battery works great!,train
+1612,movies,positive,There is a brilliant twist ending.,train
+1613,restaurants,negative,I just wanted to leave.,train
+1614,restaurants,positive,"Plus, it's only 8 bucks.",holdout
+1615,movies,negative,This is probably the most irritating show I have ever seen in my entire life.,train
+1616,products,positive,"Great it was new packaged nice works good, no problems and it came in less time then I expected!!!!",train
+1617,restaurants,negative,TOTAL WASTE OF TIME.,holdout
+1618,restaurants,positive,Everything was good and tasty!,train
+1619,products,negative,Then a few days later the a puff of smoke came out of the phone while in use.,train
+1620,movies,negative,The directing is sloppy at best.,train
+1621,restaurants,negative,did not like at all.,train
+1622,products,positive,2 thumbs up to this seller,train
+1623,products,positive,The price was very good and with the free shipping and all it was a good purchase.,train
+1624,products,negative,"I contacted the company and they told me that, although the unit was still under warranty, if I couldn't produce my receipt I was out of luck.",holdout
+1625,products,positive,"It plays louder than any other speaker of this size; the price is so low that most would think the quality is lacking, however, it's not.",holdout
+1626,products,positive,Would recommend this item.,train
+1627,restaurants,positive,"Good service, very clean, and inexpensive, to boot!",train
+1628,movies,negative,"To be honest with you, this is unbelievable nonsense and very foolish.",train
+1629,restaurants,positive,Best tater tots in the southwest.,holdout
+1630,movies,positive,This movie is so awesome!,train
+1631,movies,negative,"If this premise sound stupid, that's because it is.",holdout
+1632,movies,negative,The worst one of the series.,train
+1633,movies,negative,Do not waste your time.,train
+1634,movies,negative,"Not sure who was more lost - the flat characters or the audience, nearly half of whom walked out.",train
+1635,restaurants,negative,"Worst service to boot, but that is the least of their worries.",holdout
+1636,restaurants,negative,I can't tell you how disappointed I was.,train
+1637,restaurants,negative,"I have watched their prices inflate, portions get smaller and management attitudes grow rapidly!",train
+1638,products,positive,"It is light, has plenty of battery capacity, and is very confortable to wear for somewhat extended periods of time.",train
+1639,products,positive,"The tracfonewebsite is user friendly and makes it easy toactivate, etc.",train
+1640,movies,negative,Avoid at any and all costs.,train
+1641,restaurants,negative,"This place is overpriced, not consistent with their boba, and it really is OVERPRICED!",holdout
+1642,restaurants,positive,I found this place by accident and I could not be happier.,holdout
+1643,movies,positive,The entire audience applauded at the conclusion of the film.,train
+1644,restaurants,positive,"They have a good selection of food including a massive meatloaf sandwich, a crispy chicken wrap, a delish tuna melt and some tasty burgers.",holdout
+1645,movies,negative,"Utterly without merit on any level, this is akin to torture.",holdout
+1646,movies,negative,"In a word, it is embarrassing.",train
+1647,restaurants,positive,"As for the service, I thought it was good.",train
+1648,restaurants,positive,"It's close to my house, it's low-key, non-fancy, affordable prices, good food.",train
+1649,movies,positive,"In other words, the content level of this film is enough to easily fill a dozen other films.",train
+1650,restaurants,positive,"I'm so happy to be here!!!""",holdout
+1651,movies,negative,The character developments also lacked in depth.,train
+1652,products,positive,O my gosh the best phone I have ever had.,train
+1653,products,positive,Display is excellent and camera is as good as any from that year.,train
+1654,restaurants,negative,very tough and very short on flavor!,train
+1655,restaurants,negative,The pan cakes everyone are raving about taste like a sugary disaster tailored to the palate of a six year old.,holdout
+1656,products,negative,We are sending it back.,holdout
+1657,restaurants,positive,Generous portions and great taste.,holdout
+1658,products,negative,"The mic there is a joke, and the volume is quite low.",train
+1659,products,negative,Unfortunately it did not work.,train
+1660,products,negative,Unfortunately the ability to actually know you are receiving a call is a rather important feature and this phone is pitiful in that respect.,train
+1661,restaurants,negative,If there were zero stars I would give it zero stars.,train
+1662,restaurants,positive,The block was amazing.,train
+1663,movies,positive,"The attention given to every character, and complex psychological portrayals, detailing loyalty, treachery, love, and hope, are tremendous.",holdout
+1664,products,positive,"I received my orders well within the shipping timeframe, everything was in good working order and overall, I am very excited to have this source.",train
+1665,restaurants,negative,"The service was a little slow , considering that were served by 3 people servers so the food was coming in a slow pace.",holdout
+1666,restaurants,positive,"I don't each much pasta, but I love the homemade /hand made pastas and thin pizzas here.",holdout
+1667,products,negative,"I put the latest OS on it (v1.15g), and it now likes to slow to a crawl and lock up every once in a while.",train
+1668,products,positive,The keyboard is really worthwhile in usefulness and is sturdy enough I don't expect any problems.,train
+1669,products,negative,I wasted my little money with this earpiece.,train
+1670,products,positive,"Light weight, I hardly notice it is there.",train
+1671,products,negative,The battery is unreliable as well as the service use antena.,train
+1672,movies,negative,I don't think I've ever seen a movie half as boring as this self-indulgent piece of junk.,train
+1673,products,positive,"The range is very decent, I've been able to roam around my house with the phone in the living room with no reception/sound quality issues.",holdout
+1674,restaurants,negative,"If you want to wait for mediocre food and downright terrible service, then this is the place for you.",train
+1675,movies,negative,The film looks cheap and bland.,train
+1676,movies,negative,This is not movie-making.,holdout
+1677,products,positive,"You get extra minutes so that you can carry out the call and not get cut off.""",train
+1678,movies,negative,And the accents are absolutely abysmal!,holdout
+1679,products,negative,It also had a new problem.,train
+1680,movies,positive,I think i was one of the people who found this another one of roth's pearls.,train
+1681,restaurants,positive,The steak and the shrimp are in my opinion the best entrees at GC.,train
+1682,products,positive,So I bought about 10 of these and saved alot of money.,train
+1683,restaurants,negative,Definitely a turn off for me & i doubt I'll be back unless someone else is buying.,train
+1684,movies,positive,It is very educational for children 1 to 8 years old.,train
+1685,movies,positive,This movie is also revealing.,train
+1686,products,positive,I was very impressed with the price of the cases.,holdout
+1687,products,positive,"Provides good protection and looks classy, too.",train
+1688,restaurants,negative,"As much as I'd like to go back, I can't get passed the atrocious service and will never return.",train
+1689,restaurants,negative,"However, there was so much garlic in the fondue, it was barely edible.",train
+1690,products,positive,Someone shouldve invented this sooner.,holdout
+1691,movies,positive,"I'm glad the film didn't go for the most obvious choice, as a lesser film certainly would have.",train
+1692,products,negative,"If I take a picture, the battery drops a bar, and starts beeping, letting me know its dieing.",train
+1693,products,negative,"Obviously they have a terrible customer service, so you get what you pay for.",train
+1694,products,negative,Last time buying from you.,train
+1695,restaurants,negative,Please stay away from the shrimp stir fried noodles.,train
+1696,movies,negative,You can find better movies at youtube.,train
+1697,restaurants,positive,This is a GREAT place to eat!,train
+1698,movies,negative,The script is was there a script?,train
+1699,movies,positive,The story is also both funny and poignant at times.,holdout
+1700,restaurants,negative,We asked for the bill to leave without eating and they didn't bring that either.,train
+1701,products,positive,Fantastic buy and will get again for whatever my next phone is,train
+1702,movies,negative,It's a case of 'so bad it is laughable'.,train
+1703,movies,positive,It deserves strong love.,train
+1704,restaurants,positive,The selection on the menu was great and so were the prices.,train
+1705,restaurants,positive,The patio seating was very comfortable.,train
+1706,products,positive,":-)Oh, the charger seems to work fine.",holdout
+1707,restaurants,negative,Do yourself a favor and stay away from this dish.,train
+1708,restaurants,positive,The restaurant atmosphere was exquisite.,train
+1709,products,positive,"very clear, quality sound and you don't have to mess with the sound on your iPod since you have the sound buttons on the headset.",train
+1710,products,negative,The replacement died in a few weeks.,train
+1711,movies,positive,I guess I liked the details of his dysfunction--he was believable.,train
+1712,products,positive,"I have purchased these for both family and friends, and all enjoy their clarity and ease of use",train
+1713,movies,negative,"), and sometimes it was so embarrassing that I had to look away.",train
+1714,products,negative,"I'll be drivng along, and my headset starts ringing for no reason.",train
+1715,restaurants,negative,So don't go there if you are looking for good food...,train
+1716,products,positive,You can't beat the price on these.,holdout
+1717,products,negative,Unreliable - I'm giving up.,train
+1718,movies,negative,It's so bad it's actually worth seeing just for that reason.,holdout
+1719,restaurants,negative,There is nothing authentic about this place.,train
+1720,products,negative,"You can not answer calls with the unit, never worked once!",holdout
+1721,restaurants,negative,I will not be eating there again.,holdout
+1722,movies,positive,"The sets (especially designed to work with the camera) are amazing....stylized, beautiful and effective.",train
+1723,restaurants,positive,They have great dinners.,holdout
+1724,restaurants,positive,It was just not a fun experience.,train
+1725,restaurants,positive,I will be back many times soon.,train
+1726,movies,negative,"He is almost unbearable to watch on screen, he has little to no charisma, and terrible comedic timing.",holdout
+1727,restaurants,negative,"for 40 bucks a head, i really expect better food.",train
+1728,products,positive,The noise shield is incrediable.,train
+1729,products,positive,I would highly recommend this.,train
+1730,restaurants,negative,It shouldn't take 30 min for pancakes and eggs.,holdout
+1731,restaurants,negative,For that price I can think of a few place I would have much rather gone.,train
+1732,restaurants,positive,Favorite place in town for shawarrrrrrma!!!!!!,train
+1733,movies,positive,The characters are interesting and you really care for them.,train
+1734,products,negative,Returned 8 hours later.,train
+1735,restaurants,positive,Good beer & drink selection and good food selection.,train
+1736,restaurants,negative,I asked multiple times for the wine list and after some time of being ignored I went to the hostess and got one myself.,train
+1737,products,positive,I have yet to run this new battery below two bars and that's three days without charging.,holdout
+1738,restaurants,negative,"If the food isn't bad enough for you, then enjoy dealing with the world's worst/annoying drunk people.",train
+1739,restaurants,negative,Overall I was not impressed and would not go back.,train
+1740,movies,positive,"I don't know exactly what it is about this movie, but we latched on to this endearing movie and it has become a special part of our family's memories.",holdout
+1741,products,positive,Also makes it easier to hold on to.,holdout
+1742,products,negative,So anyone near you will hear part of your conversation.,holdout
+1743,restaurants,negative,Ordered an appetizer and took 40 minutes and then the pizza another 10 minutes.,holdout
+1744,movies,negative,"Wow, what a bad film.",train
+1745,movies,negative,The story line is just awful!,train
+1746,products,negative,Talk about USELESS customer service.,train
+1747,restaurants,negative,I hate those things as much as cheap quality black olives.,holdout
+1748,movies,positive,It's a campy sort of film that's a joy to watch.,holdout
+1749,movies,negative,I mean this in a terrible way.,holdout
+1750,products,positive,It is very comfortable on the ear.,holdout
+1751,products,positive,Those phones are working just fine now.,holdout
+1752,restaurants,positive,The chips and sals a here is amazing!!!!!!!!!!!!!!!!!!!,train
+1753,restaurants,positive,They were golden-crispy and delicious.,train
+1754,products,negative,"Bought mainly for the charger, which broke soon after purchasing.",train
+1755,products,negative,Also difficult to put on.I'd recommend avoiding this product.,holdout
+1756,restaurants,positive,"Overall, a great experience.",train
+1757,restaurants,positive,Service is friendly and inviting.,train
+1758,restaurants,positive,Our server was super nice and checked on us many times.,train
+1759,products,negative,None of the three sizes they sent with the headset would stay in my ears.,train
+1760,movies,positive,The scenery that the two daughters paint and photograph are beautiful.,holdout
+1761,products,positive,The iGo chargers and tips are really great.,holdout
+1762,products,negative,"After 3 months, screen just went black all of a sudden.",holdout
+1763,restaurants,negative,There was hardly any meat.,train
+1764,restaurants,negative,"They have horrible attitudes towards customers, and talk down to each one when customers don't enjoy their food.",holdout
+1765,restaurants,positive,"On the up side, their cafe serves really good food.",holdout
+1766,products,negative,You get what you pay for I guess.,train
+1767,restaurants,negative,"Friend's pasta -- also bad, he barely touched it.",holdout
+1768,products,negative,"I have 2-3 bars on my cell phone when I am home, but you cant not hear anything.",train
+1769,movies,negative,A piece of cinematic garbage captured on celluloid.,train
+1770,restaurants,positive,"When I'm on this side of town, this will definitely be a spot I'll hit up again!",holdout
+1771,movies,positive,"Actually, the graphics were good at the time.",holdout
+1772,restaurants,positive,"They have a plethora of salads and sandwiches, and everything I've tried gets my seal of approval.",train
+1773,movies,negative,The least said about the acting the better.,train
+1774,products,negative,"While I managed to bend the leaf spring back in place, the metal now has enough stress that it will break on the next drop.",train
+1775,products,negative,The plug did not work very well.,train
+1776,products,negative,"If you have several dozen or several hundred contacts, then imagine the fun of sending each of them one by one.",train
+1777,restaurants,negative,"seems like a good quick place to grab a bite of some familiar pub food, but do yourself a favor and look elsewhere.",train
+1778,restaurants,positive,"Love the margaritas, too!",train
+1779,movies,negative,"This movie suffered because of the writing, it needed more suspense.",train
+1780,products,positive,It's very convenient and simple to use - gets job done & makes the car ride so much smoother.,train
+1781,movies,negative,"Bad script, bad direction and horrible acting make this one plain bad!",train
+1782,movies,positive,The rest of the cast also play well.,holdout
+1783,movies,negative,"This was reflected not only in the cast, but also in the below-par script, which borrowed much from the earlier classic.",holdout
+1784,restaurants,positive,I can say that the desserts were yummy.,train
+1785,restaurants,negative,It also took her forever to bring us the check when we asked for it.,train
+1786,movies,positive,But this understated film leaves a lasting impression.,train
+1787,movies,positive,"And there wasn't a single sour note struck acting-wise, either; some surprisingly solid casting, here.",train
+1788,products,positive,"It is very comfortable to wear as well, which is probably the most important aspect about using a case.",train
+1789,products,positive,The company shipped my product very promptly and it works well.,train
+1790,restaurants,negative,We'll never go again.,holdout
+1791,restaurants,negative,Overpriced for what you are getting.,holdout
+1792,restaurants,positive,The shrimp tender and moist.,train
+1793,restaurants,negative,"The meat was pretty dry, I had the sliced brisket and pulled pork.",holdout
+1794,restaurants,negative,But I definitely would not eat here again.,train
+1795,restaurants,negative,"The staff are now not as friendly, the wait times for being served are horrible, no one even says hi for the first 10 minutes.",holdout
+1796,movies,positive,It was clear that she had the range and ability to pull off this part.,train
+1797,restaurants,positive,The staff are also very friendly and efficient.,train
+1798,restaurants,negative,But then they came back cold.,train
+1799,restaurants,positive,"The staff are great, the ambiance is great.",train
+1800,restaurants,positive,I would recommend saving room for this!,train
+1801,restaurants,negative,"I probably won't be back, to be honest.",train
+1802,restaurants,negative,When my mom and I got home she immediately got sick and she only had a few bites of salad.,train
+1803,restaurants,positive,He came running after us when he realized my husband had left his sunglasses on the table.,holdout
+1804,movies,positive,"Just consider the excellent story, solid acting and look of the film as added bonuses.",holdout
+1805,restaurants,positive,"I had a salad with the wings, and some ice cream for dessert and left feeling quite satisfied.",holdout
+1806,restaurants,negative,Do not waste your money here!,train
+1807,movies,positive,"Plus, with the movie's rather modest budget and fast running time, it does an amazing job!",train
+1808,products,negative,"Terrible product, and waste of money!",train
+1809,products,negative,Obviously there is a problem with the adhesive.,train
+1810,products,negative,I find this inexcusable and so will probably be returning this phone and perhaps changing carriers.,train
+1811,restaurants,negative,it was a drive to get there.,train
+1812,restaurants,positive,The ambiance was incredible.,train
+1813,movies,negative,"It didn't make me scared, horrified, or make me sympathetic towards the characters; it was simply annoying.",train
+1814,movies,positive,A great film by a great director.,holdout
+1815,products,negative,It's kind of embarrassing to use because of how it looks and mostly it's embarrassing how child-like the company is.,train
+1816,restaurants,positive,"And considering the two of us left there very full and happy for about $20, you just can't go wrong.",holdout
+1817,restaurants,positive,Cant say enough good things about this place.,train
+1818,movies,positive,"For that, it's worth checking out.",train
+1819,movies,positive,""" With great sound effects, and impressive special effects, I can't recommend this movie enough.",train
+1820,restaurants,positive,Great place to relax and have an awesome burger and beer.,train
+1821,restaurants,negative,At least think to refill my water before I struggle to wave you over for 10 minutes.,holdout
+1822,movies,negative,The story starts too fast with absolutely no suspense or build-up in the slightest.,train
+1823,movies,negative,This film (and I use that word loosely) is an insult to the movie-going public.,train
+1824,products,negative,"After my phone got to be about a year old, it's been slowly breaking despite much care on my part.",train
+1825,products,negative,Don't trust their website and don't expect any helpful support.,train
+1826,restaurants,negative,The place was fairly clean but the food simply wasn't worth it.,holdout
+1827,movies,negative,Your brain will attempt to shut-down as part of a primal impulse of self-preservation.,train
+1828,movies,positive,This movie has a cutting edge to it.,train
+1829,movies,positive,I don't think you will be disappointed.,train
+1830,restaurants,positive,Food was really good and I got full petty fast.,train
+1831,products,negative,Does not work for listening to music with the cingular 8125.,train
+1832,products,negative,"I only used it two days, and it wasn't always easy to hear with.",train
+1833,movies,negative,"Things happen, characters personalities change, plot twists occur for no real reason other than that script calls for it.",train
+1834,products,negative,The battery is completely useless to me.,train
+1835,restaurants,positive,"Perfect for someone (me) who only likes beer ice cold, or in this case, even colder.",holdout
+1836,restaurants,positive,What I really like there is the crepe station.,train
+1837,movies,negative,The fish is badly made and some of its underwater shots are repeated a thousand times in the film.,train
+1838,restaurants,positive,"The burger is good beef, cooked just right.",train
+1839,products,negative,Customer service was terrible.,train
+1840,restaurants,negative,I am far from a sushi connoisseur but I can definitely tell the difference between good food and bad food and this was certainly bad food.,holdout
+1841,movies,negative,The film has an ultra-cheap look to it.,holdout
+1842,movies,negative,i wouldnt see this movie again for free.,holdout
+1843,movies,positive,The warmth it generates is in contrast to its austere backdrop.,train
+1844,restaurants,positive,Service was fine and the waitress was friendly.,train
+1845,restaurants,negative,My husband said she was very rude... did not even apologize for the bad food or anything.,train
+1846,restaurants,negative,We got the food and apparently they have never heard of salt and the batter on the fish was chewy.,train
+1847,products,negative,The update procedure is difficult and cumbersome.,holdout
+1848,products,negative,Not as good as I had hoped.,train
+1849,restaurants,positive,"Cute, quaint, simple, honest.",holdout
+1850,products,positive,It's very attractive and appears to be of good quality.,holdout
+1851,movies,positive,The two main characters may be two of the most believable children I ever saw put on screen.,holdout
+1852,movies,negative,This is definitely one of the bad ones.,train
+1853,restaurants,positive,"They could serve it with just the vinaigrette and it may make for a better overall dish, but it was still very good.",train
+1854,products,negative,"Another note about this phone's appearance is that it really looks rather bland, especially in the all black model.",train
+1855,movies,negative,"Almost everyone involved must be return to school, acting is utterly predictable and bad, script is pile of garbage all round.",holdout
+1856,products,positive,The voice recognition thru the handset is excellent.,train
+1857,products,negative,I only hear garbage for audio.,train
+1858,products,negative,"There was so much hype over this phone that I assumed it was the best, my mistake.",holdout
+1859,products,positive,Motorola finally got the voice quality of a bluetooth headset right.,train
+1860,products,positive,My sister has one also and she loves it.,holdout
+1861,movies,negative,"The only real effects work is the presence of all the animals, and the integration of those into the scenes is some of the worst and most obvious blue/green-screen work I've ever seen.",train
+1862,products,negative,One thing I hate is the mode set button at the side.,train
+1863,products,negative,I want my money back.,train
+1864,restaurants,negative,But the service was beyond bad.,holdout
+1865,products,positive,Setup went very smoothly.,holdout
+1866,movies,positive,A world better than 95% of the garbage in the theatres today.,train
+1867,products,positive,I'm still infatuated with this phone.,train
+1868,restaurants,positive,will definitely be back!,holdout
+1869,products,positive,Good product - incredible value.,train
+1870,movies,negative,The dialogue is composed of things that make little sense.,train
+1871,restaurants,negative,The potato chip order was sad... I could probably count how many chips were in that box and it was probably around 12.,train
+1872,restaurants,negative,I immediately said I wanted to talk to the manager but I did not want to talk to the guy who was doing shots of fireball behind the bar.,train
+1873,restaurants,positive,"I always order from the vegetarian menu during dinner, which has a wide array of options to choose from.",train
+1874,products,positive,"Nice case, feels good in your hands.",holdout
+1875,movies,positive,Having to humour him just to get by and get through the day was so apt.,train
+1876,restaurants,negative,"The chips that came out were dripping with grease, and mostly not edible.",train
+1877,products,positive,The accompanied software is almost brilliant.,train
+1878,movies,negative,The death row scenes were entirely unmoving.,train
+1879,products,positive,"After charging overnight, these batteries work great.",train
+1880,movies,positive,But it wasn't until I watched this film that I realised how great he actually was.,train
+1881,products,positive,I found the product to be easy to set up and use.,train
+1882,movies,negative,The lead man is charisma-free.,train
+1883,products,positive,Better than you'd expect.,holdout
+1884,movies,positive,How can anyone in their right mind ask for anything more from a movie than this?,holdout
+1885,restaurants,positive,My friend loved the salmon tartar.,train
+1886,restaurants,negative,The feel of the dining room was more college cooking course than high class dining and the service was slow at best.,train
+1887,products,positive,Highly recommend for any one who has a blue tooth phone.,train
+1888,movies,negative,Don't waste your time watching this rubbish non-researched film.,train
+1889,products,positive,"Good value, works fine - power via USB, car, or wall outlet.",train
+1890,movies,negative,But it's just not funny.,holdout
+1891,products,negative,The text messaging feature is really tricky to use.,train
+1892,restaurants,positive,The pancake was also really good and pretty large at that.,train
+1893,products,positive,It does everything the description said it would.,holdout
+1894,restaurants,negative,We waited for forty five minutes in vain.,train
+1895,movies,negative,I certainly do not mean this distinction in a good way.,train
+1896,restaurants,negative,Gave up trying to eat any of the crust (teeth still sore).,train
