@@ -1,0 +1,17 @@
+Source and license of sms_sample.csv
+====================================
+
+sms_sample.csv    1,346 rows x 4 columns (id, label, text, page_split)
+----------------------------------------------------------------------
+A screened sample of the SMS Spam Collection v.1, made for teaching: 1,137 ordinary messages (ham) and 209 spam.
+page_split marks the 70/30 split a course activity uses (942 training rows, 404 holdout rows).
+
+Source:  Almeida, T. and Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository.
+         https://doi.org/10.24432/C5CC84   (https://archive.ics.uci.edu/dataset/228/sms+spam+collection)
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Retrieved: 15 December 2026.
+
+Changes made to the source: exact and near duplicates dropped; messages with characters outside plain ASCII other
+than the pound sign dropped; messages with an e-mail address, a personal name or an offensive word dropped by rule;
+the remaining messages were then read by hand and more were dropped; every run of five or more digits, and every
+spaced-out phone number, has each digit replaced by 0. 5,574 messages in the source, 1,346 kept.
