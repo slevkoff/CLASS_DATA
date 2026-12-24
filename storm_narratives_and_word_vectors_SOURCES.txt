@@ -1,0 +1,52 @@
+Sources and license of storm_narratives_sample.csv and storm_word_vectors.csv
+=============================================================================
+
+Both files were made for teaching from storm.csv.bz2, which is in this repository. This note states where they
+came from, their license and what was changed.
+
+
+storm.csv.bz2    the source of both files
+-----------------------------------------
+902,297 storm events in the United States, 1950 to 2011, in 37 columns. The records are from the Storm Events
+Database of the NOAA National Centers for Environmental Information. The two files below use the columns
+BGN_DATE, STATE, EVTYPE and REMARKS.
+
+Source:  NOAA National Centers for Environmental Information. Storm Events Database.
+         https://www.ncei.noaa.gov/stormevents/
+License: a work of the United States government, in the public domain in the United States (17 U.S.C. 105).
+Retrieved: the date is not recorded. The file has been in this repository since 8 October 2021.
+
+
+storm_narratives_sample.csv    2,000 rows x 7 columns (id, year, state, evtype, text, n1_e3, n2_lm)
+---------------------------------------------------------------------------------------------------
+A screened sample of the narrative remarks (column REMARKS): 250 for each of eight event types (drought, flash
+flood, hail, heavy snow, lightning, thunderstorm wind, tornado and wildfire), from events of 1996 to 2009.
+n1_e3 marks the 70/30 split that one course activity uses on 600 of the rows (420 training rows, 180 holdout rows;
+empty for the other 1,400). n2_lm marks the 80/20 split that another activity uses on all 2,000 rows (1,600
+training rows, 400 holdout rows).
+
+Changes made to the source: events from 1996 on of the eight types were kept, with TSTM WIND and THUNDERSTORM
+WINDS counted as THUNDERSTORM WIND and WILD/FOREST FIRE as WILDFIRE; whitespace runs became one space; where the
+field holds an event narrative and an episode narrative, the event narrative was kept (the episode narrative when
+the event narrative has fewer than 60 characters); dropped were narratives shorter than 60 or longer than 320
+characters, narratives with a character outside plain ASCII or one of < > & @, narratives that mention a death,
+an injury or a person, narratives with a street address or a home on a named street, and duplicates; 250 of each
+type were then drawn at random and the rows put in a random order. One narrative that the word screen let through
+(id 1166) was found on a later read and replaced by another lightning narrative.
+
+
+storm_word_vectors.csv    2,000 rows x 52 columns (word, count, d1 to d50)
+--------------------------------------------------------------------------
+Word vectors trained for the course on the narrative remarks of the same source. They are not a published
+pretrained set. count is the number of times the word occurs in the training text.
+
+Trained on: the narratives of events from 1996 on that have 40 or more characters, duplicates dropped: 385,415
+narratives, 25.6 million words, 72,785 of them distinct.
+Vocabulary: the 2,000 most frequent words (the least frequent occurs 713 times). Numbers and single letters other
+than "a" and "i" get no vector. Words about deaths and injuries and words for people were left out.
+Method: co-occurrence counts in a window of 4 words on each side, each pair weighted by one over the distance
+between the two words; positive pointwise mutual information, with the context counts raised to the power 0.75;
+truncated singular value decomposition to 50 dimensions; each word's vector is its row of U times the square root
+of the singular values, divided by its length.
+Storage: each number was multiplied by 127 and rounded, so the file holds whole numbers between -127 and 127.
+Divide each row by its length again before use.
